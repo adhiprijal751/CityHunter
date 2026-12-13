@@ -1,0 +1,56 @@
+[
+  {
+    "id": "budapest",
+    "name": "Budapest",
+    "country": "Hungary",
+    "code": "BUD",
+    "lat": 47.4979,
+    "lon": 19.0402,
+    "placeCount": 35
+  },
+  {
+    "id": "vienna",
+    "name": "Vienna",
+    "country": "Austria",
+    "code": "VIE",
+    "lat": 48.2085,
+    "lon": 16.3731,
+    "placeCount": 16
+  },
+  {
+    "id": "prague",
+    "name": "Prague",
+    "country": "Czechia",
+    "code": "PRG",
+    "lat": 50.0875,
+    "lon": 14.4213,
+    "placeCount": 17
+  },
+  {
+    "id": "paris",
+    "name": "Paris",
+    "country": "France",
+    "code": "PAR",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "placeCount": 16
+  },
+  {
+    "id": "london",
+    "name": "London",
+    "country": "United Kingdom",
+    "code": "LON",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "placeCount": 16
+  },
+  {
+    "id": "nyc",
+    "name": "New York City",
+    "country": "United States",
+    "code": "NYC",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "placeCount": 17
+  }
+]

@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+
+# Gradle / Kotlin build output
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific / secrets
+local.properties
+*.jks
+*.keystore
+
+# Archives not part of the app
+*.zip
+*.tgz
+
+# Firebase config (repo is public; each teammate downloads their own from the Firebase console)
+google-services.json

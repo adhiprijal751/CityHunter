@@ -1,0 +1,183 @@
+{
+  "timeOptions": [
+    {
+      "id": "half_day",
+      "label": "Half day (about 4 h)",
+      "minutes": 240,
+      "maxStops": 4
+    },
+    {
+      "id": "full_day",
+      "label": "Full day (about 8 h)",
+      "minutes": 480,
+      "maxStops": 7
+    },
+    {
+      "id": "two_days",
+      "label": "Two days",
+      "minutes": 960,
+      "maxStops": 12
+    }
+  ],
+  "defaultUnlockRadiusMeters": 75,
+  "walkingMetersPerMinute": 75,
+  "mlKitMinConfidence": 0.5,
+  "scoring": {
+    "unlock": 50,
+    "riddleModeUnlock": 75,
+    "photoVerified": 100,
+    "photoHonorSystem": 50,
+    "hintPenalty": -25,
+    "huntCompleteBonus": 200
+  },
+  "badges": [
+    {
+      "id": "first_steps",
+      "name": "First Steps",
+      "description": "Unlock your first stop.",
+      "type": "stops_completed",
+      "count": 1
+    },
+    {
+      "id": "hunt_master",
+      "name": "Hunt Master",
+      "description": "Finish a whole hunt.",
+      "type": "hunts_completed",
+      "count": 1
+    },
+    {
+      "id": "history_buff",
+      "name": "History Buff",
+      "description": "Complete 5 history stops.",
+      "type": "interest_stops",
+      "interest": "history",
+      "count": 5
+    },
+    {
+      "id": "art_lover",
+      "name": "Art Lover",
+      "description": "Complete 5 art stops.",
+      "type": "interest_stops",
+      "interest": "art",
+      "count": 5
+    },
+    {
+      "id": "foodie",
+      "name": "Foodie",
+      "description": "Complete 3 food stops.",
+      "type": "interest_stops",
+      "interest": "food",
+      "count": 3
+    },
+    {
+      "id": "pilgrim",
+      "name": "Pilgrim",
+      "description": "Complete 3 sacred-place stops.",
+      "type": "interest_stops",
+      "interest": "religion",
+      "count": 3
+    },
+    {
+      "id": "photo_pro",
+      "name": "Photo Pro",
+      "description": "Get 10 photos verified by ML Kit.",
+      "type": "photos_verified",
+      "count": 10
+    },
+    {
+      "id": "globetrotter",
+      "name": "Globetrotter",
+      "description": "Collect Passport stamps from 3 cities.",
+      "type": "cities_visited",
+      "count": 3
+    },
+    {
+      "id": "marathon",
+      "name": "Marathon",
+      "description": "Finish a two-day hunt.",
+      "type": "time_option_completed",
+      "timeOption": "two_days",
+      "count": 1
+    }
+  ],
+  "placeLabels": [
+    "Alcohol",
+    "Bar",
+    "Bathing",
+    "Bear",
+    "Bird",
+    "Boat",
+    "Bread",
+    "Brick",
+    "Bridge",
+    "Building",
+    "Bull",
+    "Cake",
+    "Cappuccino",
+    "Car",
+    "Castle",
+    "Cathedral",
+    "Cattle",
+    "Cave",
+    "Church",
+    "Cliff",
+    "Clock",
+    "Coffee",
+    "Comics",
+    "Concert",
+    "Crowd",
+    "Cuisine",
+    "Cup",
+    "Dinosaur",
+    "Dog",
+    "Duck",
+    "Fast food",
+    "Ferris wheel",
+    "Flora",
+    "Flower",
+    "Food",
+    "Frigate",
+    "Fruit",
+    "Fun",
+    "Garden",
+    "Horse",
+    "Infrastructure",
+    "Lake",
+    "Leisure",
+    "Meal",
+    "Metal",
+    "Monument",
+    "Mosque",
+    "Museum",
+    "Neon",
+    "Palace",
+    "Paper",
+    "Park",
+    "Pattern",
+    "Penguin",
+    "Plant",
+    "Pool",
+    "Poster",
+    "River",
+    "Road",
+    "Rock",
+    "Roof",
+    "Ruins",
+    "Shelf",
+    "Shoe",
+    "Sky",
+    "Skyline",
+    "Skyscraper",
+    "Stadium",
+    "Stairs",
+    "Statue",
+    "Swimming",
+    "Tableware",
+    "Temple",
+    "Tile",
+    "Tower",
+    "Vegetable",
+    "Vehicle",
+    "Wall"
+  ]
+}

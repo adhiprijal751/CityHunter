@@ -1,0 +1,2924 @@
+[
+  {
+    "id": 39490598,
+    "cityId": "budapest",
+    "name": "Aquincum Civil Amphitheatre",
+    "lat": 47.56761,
+    "lon": 19.04792,
+    "description": "Ancient Roman amphitheater in Budapest",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Budapest_III.%2C_Aquincum%2C_Ancient_Roman_civil_amphitheatre.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=39490598",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 20,
+    "unlockRadiusMeters": 100,
+    "riddle": "Near the Roman ruins on the city's northern edge lies an oval of stone where townsfolk watched the games. The soldiers had a bigger one down the road.",
+    "photoChallenge": "Photograph the oval arena from the edge of its stone walls.",
+    "mlKitLabels": [
+      "Ruins",
+      "Rock",
+      "Stadium",
+      "Brick",
+      "Wall"
+    ],
+    "funFact": "The smaller of Aquincum's two amphitheatres, it stood just outside the northern wall of the Roman civil town."
+  },
+  {
+    "id": 39490646,
+    "cityId": "budapest",
+    "name": "Aquincum Military Amphitheatre",
+    "lat": 47.532778,
+    "lon": 19.038889,
+    "description": "Ancient Roman amphitheater in Budapest",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Roman_amphitheatre_(for_the_military)%2C_Budapest_03.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=39490646",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 20,
+    "unlockRadiusMeters": 100,
+    "riddle": "City blocks surround me now, but around 145 AD Roman legionaries packed my stone oval to watch the games.",
+    "photoChallenge": "Photograph the arena's stone walls with the city around them.",
+    "mlKitLabels": [
+      "Ruins",
+      "Rock",
+      "Stadium",
+      "Brick",
+      "Wall"
+    ],
+    "funFact": "Built around 145 AD under Emperor Antoninus Pius, it is the larger of Budapest's two Roman amphitheatres."
+  },
+  {
+    "id": 17603979,
+    "cityId": "budapest",
+    "name": "Aquincum Museum",
+    "lat": 47.565631,
+    "lon": 19.049817,
+    "description": "Museum in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Aquincumi_muzeum.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=17603979",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 150,
+    "riddle": "Before Budapest there was me: a Roman town of baths and streets, now a field of stone foundations on the city's northern edge.",
+    "photoChallenge": "Photograph the Roman ruins with columns or stone walls in the frame.",
+    "mlKitLabels": [
+      "Ruins",
+      "Rock",
+      "Brick",
+      "Wall",
+      "Monument"
+    ],
+    "funFact": "Aquincum was a Roman garrison town and later the capital of Pannonia Inferior. The museum on the site opened in 1894."
+  },
+  {
+    "id": 2994351,
+    "cityId": "budapest",
+    "name": "Buda Castle",
+    "lat": 47.496111,
+    "lon": 19.039722,
+    "description": "Castle complex in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Budav%C3%A1ri_Palota%2C_ABCDEF_%C3%A9p%C3%BClet.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2994351",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 200,
+    "riddle": "Kings slept above the river where a giant mythical bird now spreads its wings at my gate.",
+    "photoChallenge": "Find the bronze Turul bird and photograph it with the palace or the river behind it.",
+    "mlKitLabels": [
+      "Castle",
+      "Palace",
+      "Statue",
+      "Building",
+      "Bird"
+    ],
+    "funFact": "The palace was rebuilt several times, most recently after heavy damage in the Second World War."
+  },
+  {
+    "id": 19905340,
+    "cityId": "budapest",
+    "name": "Budapest Zoo and Botanical Garden",
+    "lat": 47.518022,
+    "lon": 19.077506,
+    "description": "Zoo in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Hungary_budapest_zoo_entry.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=19905340",
+    "interests": [
+      "nature"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 200,
+    "riddle": "Stone elephants guard my Art Nouveau gate, and I've welcomed animals and visitors since 1866.",
+    "photoChallenge": "Photograph any animal, or the elephants on the entrance gate.",
+    "mlKitLabels": [
+      "Bird",
+      "Bear",
+      "Penguin",
+      "Horse",
+      "Duck",
+      "Statue"
+    ],
+    "funFact": "Opened in 1866, it is one of the oldest zoos in the world."
+  },
+  {
+    "id": 20973362,
+    "cityId": "budapest",
+    "name": "Café Gerbeaud",
+    "lat": 47.497014,
+    "lon": 19.050417,
+    "description": "Coffeehouses in Hungary and Japan",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Cafe_Gerbeaud_01.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=20973362",
+    "interests": [
+      "food",
+      "history"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 50,
+    "riddle": "A Swiss confectioner made me famous on the city's busiest square. Cakes have been served under my chandeliers since the 1800s.",
+    "photoChallenge": "Photograph a cake or coffee (Dobos or Esterházy torte, ideally).",
+    "mlKitLabels": [
+      "Cake",
+      "Coffee",
+      "Food",
+      "Cup",
+      "Tableware",
+      "Cappuccino"
+    ],
+    "funFact": "Founded in 1858, the café is named after Emil Gerbeaud, the Swiss confectioner who took it over in 1884."
+  },
+  {
+    "id": 7706391,
+    "cityId": "budapest",
+    "name": "Dohány Street Synagogue",
+    "lat": 47.4959,
+    "lon": 19.0607,
+    "description": "Synagogue in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Synagogue-Budapest.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=7706391",
+    "interests": [
+      "religion",
+      "history",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 75,
+    "riddle": "Two onion-domed towers rise over the largest house of prayer of my kind in Europe. In my garden, a metal willow remembers.",
+    "photoChallenge": "Photograph the twin towers of the facade from the street.",
+    "mlKitLabels": [
+      "Building",
+      "Tower",
+      "Temple",
+      "Church"
+    ],
+    "funFact": "It is the largest synagogue in Europe. The weeping-willow memorial in the garden carries names of Hungarian Jews murdered in the Holocaust."
+  },
+  {
+    "id": 3733065,
+    "cityId": "budapest",
+    "name": "Fisherman's Bastion",
+    "lat": 47.50222,
+    "lon": 19.03472,
+    "description": "Fortification in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Hal%C3%A1szb%C3%A1stya_2017.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=3733065",
+    "interests": [
+      "architecture",
+      "history",
+      "nature"
+    ],
+    "visitMinutes": 40,
+    "unlockRadiusMeters": 100,
+    "riddle": "Seven white turrets, one for each tribe that came from the east. I look like a fortress but have never defended anything.",
+    "photoChallenge": "Frame a photo through one of the white arches with the river or Parliament beyond.",
+    "mlKitLabels": [
+      "Castle",
+      "Building",
+      "Tower",
+      "Stairs",
+      "Sky"
+    ],
+    "funFact": "Built between 1895 and 1902 as a lookout terrace. Its name comes from the fishermen's guild that defended this stretch of the walls in the Middle Ages."
+  },
+  {
+    "id": 3607021,
+    "cityId": "budapest",
+    "name": "Franz Liszt Academy of Music",
+    "lat": 47.503247,
+    "lon": 19.064517,
+    "description": "Concert hall and music conservatory in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Liszt_Ferenc_Zenem%C5%B1v%C3%A9szeti_Egyetem_2013-ban_fel%C3%BAj%C3%ADtott_homlokzata.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=3607021",
+    "interests": [
+      "music",
+      "architecture"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 75,
+    "riddle": "A seated composer looks down from above my doors. He founded me himself, and golden Art Nouveau ornament fills my great hall.",
+    "photoChallenge": "Photograph the statue of the seated composer above the entrance.",
+    "mlKitLabels": [
+      "Statue",
+      "Building",
+      "Palace"
+    ],
+    "funFact": "Franz Liszt founded the academy in 1875. The current Art Nouveau building opened in 1907."
+  },
+  {
+    "id": 1672696,
+    "cityId": "budapest",
+    "name": "Gellért Baths",
+    "lat": 47.483708,
+    "lon": 19.050972,
+    "description": "Historic site in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Budapest%2C_Gell%C3%A9rt_f%C3%BCrd%C5%91.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1672696",
+    "interests": [
+      "nature",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "Art Nouveau mosaics and columns surround my pools at the foot of a hill named after a martyred bishop.",
+    "photoChallenge": "Photograph the ornate entrance hall or the columned indoor pool.",
+    "mlKitLabels": [
+      "Pool",
+      "Building",
+      "Bathing",
+      "Swimming",
+      "Tile"
+    ],
+    "funFact": "Opened in 1918, the bath shares its building with the historic Hotel Gellért. Its springs were used for healing in the Middle Ages."
+  },
+  {
+    "id": 8323399,
+    "cityId": "budapest",
+    "name": "Gellért Hill Cave",
+    "lat": 47.484922,
+    "lon": 19.052172,
+    "description": "Cave in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/IMG_0291_-_Hungary%2C_Buda_-_Gell%C3%A9rt_Hill_Cave_(Szent_Gell%C3%A9rt_t%C3%A9r).JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=8323399",
+    "interests": [
+      "religion",
+      "nature",
+      "quirky"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 75,
+    "riddle": "A hermit once healed the sick with warm mud near my mouth. Later, monks turned me into a church carved into the rock.",
+    "photoChallenge": "Photograph the cave entrance in the cliff face.",
+    "mlKitLabels": [
+      "Cave",
+      "Rock",
+      "Cliff",
+      "Church"
+    ],
+    "funFact": "Pauline monks opened the cave church in 1926. The communist regime sealed it in 1951, and it reopened in 1989."
+  },
+  {
+    "id": 6155085,
+    "cityId": "budapest",
+    "name": "Great Market Hall",
+    "lat": 47.48669,
+    "lon": 19.0588,
+    "description": "Market hall in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/VasarcsarnokFotoThalerTamas.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=6155085",
+    "interests": [
+      "food",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 75,
+    "riddle": "Under my patterned tile roof, paprika hangs in strings and lángos sizzle upstairs. I'm the biggest indoor market in town.",
+    "photoChallenge": "Photograph a stall piled with paprika, sausages or fresh produce.",
+    "mlKitLabels": [
+      "Food",
+      "Vegetable",
+      "Fruit",
+      "Cuisine",
+      "Building"
+    ],
+    "funFact": "Opened in 1897, it is Budapest's largest and oldest indoor market. The roof is covered in colored Zsolnay tiles."
+  },
+  {
+    "id": 4116284,
+    "cityId": "budapest",
+    "name": "Gresham Palace",
+    "lat": 47.499747,
+    "lon": 19.047981,
+    "description": "Historic building in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Gresham_Palace_-_Stierch_01.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=4116284",
+    "interests": [
+      "architecture"
+    ],
+    "visitMinutes": 15,
+    "unlockRadiusMeters": 50,
+    "riddle": "A London insurance company built me, and peacocks decorate my wrought-iron gates. Today I welcome guests of a luxury hotel.",
+    "photoChallenge": "Photograph the Art Nouveau facade or its wrought-iron gate.",
+    "mlKitLabels": [
+      "Building",
+      "Palace",
+      "Metal",
+      "Pattern"
+    ],
+    "funFact": "Completed in 1906 for the Gresham Life Assurance Company, it is now the Four Seasons Hotel Gresham Palace."
+  },
+  {
+    "id": 2613261,
+    "cityId": "budapest",
+    "name": "Heroes' Square",
+    "lat": 47.515,
+    "lon": 19.077778,
+    "description": "UNESCO World Heritage Site in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/HUN-2015-Budapest-Heroes%E2%80%99_Square.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2613261",
+    "interests": [
+      "history",
+      "art"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 120,
+    "riddle": "Seven horsemen ride forever at my center while an archangel watches from a tall column. I was built for a thousand-year anniversary.",
+    "photoChallenge": "Photograph the seven chieftains on horseback with the column above them.",
+    "mlKitLabels": [
+      "Monument",
+      "Statue",
+      "Horse",
+      "Sky"
+    ],
+    "funFact": "The Millennium Monument shows the seven Magyar chieftains, with Archangel Gabriel on top of a 36 m column."
+  },
+  {
+    "id": 2641959,
+    "cityId": "budapest",
+    "name": "House of Terror",
+    "lat": 47.5069,
+    "lon": 19.0651,
+    "description": "Museum in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Budapest_Haus_des_Terrors.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2641959",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 75,
+    "riddle": "A black frame on my roof casts a single word in shadow on the pavement. Two dictatorships used my rooms. Now I remember their victims.",
+    "photoChallenge": "Photograph the building from across the avenue, including the black canopy on the roof.",
+    "mlKitLabels": [
+      "Building",
+      "Roof",
+      "Wall"
+    ],
+    "funFact": "Andrássy út 60 was used by the Arrow Cross in 1944 and later by the communist secret police. It opened as a museum in 2002."
+  },
+  {
+    "id": 7799944,
+    "cityId": "budapest",
+    "name": "Hungarian National Museum",
+    "lat": 47.491111,
+    "lon": 19.062778,
+    "description": "Museum in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Magyar_Nemzeti_M%C3%BAzeum.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=7799944",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "On March 15, 1848, a revolution gathered at my steps. Behind my columns lies the story of a nation.",
+    "photoChallenge": "Photograph the columned portico from the garden in front.",
+    "mlKitLabels": [
+      "Building",
+      "Museum",
+      "Palace",
+      "Stairs"
+    ],
+    "funFact": "Founded in 1802. The steps are linked to the 1848 revolution, which is why March 15 celebrations still gather here."
+  },
+  {
+    "id": 3032195,
+    "cityId": "budapest",
+    "name": "Hungarian Parliament Building",
+    "lat": 47.506944,
+    "lon": 19.045556,
+    "description": "Seat of the National Assembly of Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=3032195",
+    "interests": [
+      "architecture",
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 150,
+    "riddle": "I'm the largest building in the land, a Gothic lace of spires on the riverbank. Inside I guard a crown with a crooked cross.",
+    "photoChallenge": "Photograph the dome and spires. Bonus if you shoot it from across the Danube.",
+    "mlKitLabels": [
+      "Building",
+      "Palace",
+      "Tower",
+      "River",
+      "Skyline"
+    ],
+    "funFact": "Completed in 1904, it is the largest building in Hungary. The Holy Crown has been displayed under its dome since 2000."
+  },
+  {
+    "id": 1438363,
+    "cityId": "budapest",
+    "name": "Hungarian State Opera House",
+    "lat": 47.502778,
+    "lon": 19.058056,
+    "description": "Neo-Renaissance opera house in Budapest",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Opera_blue.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1438363",
+    "interests": [
+      "music",
+      "architecture"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 75,
+    "riddle": "Legend says an emperor told my architect to keep me smaller than the one in Vienna. He did, then made me more beautiful.",
+    "photoChallenge": "Photograph the entrance facade with one of the two composer statues beside the doors.",
+    "mlKitLabels": [
+      "Building",
+      "Palace",
+      "Statue"
+    ],
+    "funFact": "Designed by Miklós Ybl, it opened in 1884. Statues of Franz Liszt and Ferenc Erkel flank the main entrance."
+  },
+  {
+    "id": 39679657,
+    "cityId": "budapest",
+    "name": "Liberty Square",
+    "lat": 47.504722,
+    "lon": 19.050278,
+    "description": "Public place in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Szabads%C3%A1g_t%C3%A9r_-_Budapest.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=39679657",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 120,
+    "riddle": "On my lawns, a Soviet obelisk, an American embassy and a bronze American president out for a stroll all share the same square.",
+    "photoChallenge": "Find the bronze statue of the walking president and photograph it.",
+    "mlKitLabels": [
+      "Statue",
+      "Monument",
+      "Park"
+    ],
+    "funFact": "The Ronald Reagan statue was unveiled in 2011, close to the Soviet war memorial and the US Embassy."
+  },
+  {
+    "id": 8362709,
+    "cityId": "budapest",
+    "name": "Liberty Statue",
+    "lat": 47.486389,
+    "lon": 19.048056,
+    "description": "Monument on the Gellért Hill in Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Budapest_Gell%C3%A9rt_socha_svobody_1.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=8362709",
+    "interests": [
+      "history",
+      "nature"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 100,
+    "riddle": "High on a hill, a woman lifts a palm leaf to the sky. You can see her from almost every bridge in town.",
+    "photoChallenge": "Photograph the statue from below so the palm leaf points into the sky.",
+    "mlKitLabels": [
+      "Statue",
+      "Monument",
+      "Sky"
+    ],
+    "funFact": "Erected in 1947 to mark the Soviet liberation, it was rededicated after 1989 to everyone who died for Hungary's freedom."
+  },
+  {
+    "id": 38595315,
+    "cityId": "budapest",
+    "name": "Little Princess statue",
+    "lat": 47.49591,
+    "lon": 19.04822,
+    "description": "Sculpture in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Little-Princess-Budapest.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=38595315",
+    "interests": [
+      "quirky",
+      "art"
+    ],
+    "visitMinutes": 10,
+    "unlockRadiusMeters": 60,
+    "riddle": "A small girl in a paper crown sits on the riverside railing, watching trams go by. Her sculptor's daughter was the model.",
+    "photoChallenge": "Photograph the little princess with the river or the castle behind her.",
+    "mlKitLabels": [
+      "Statue",
+      "River",
+      "Sky",
+      "Monument"
+    ],
+    "funFact": "László Marton made a small version in 1972. The life-size statue on the promenade was unveiled in 1990."
+  },
+  {
+    "id": 1602976,
+    "cityId": "budapest",
+    "name": "Margaret Island",
+    "lat": 47.5275,
+    "lon": 19.0475,
+    "description": "Island in the Danube river in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Budapest_Donauinsel_2.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1602976",
+    "interests": [
+      "nature"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 400,
+    "riddle": "I'm a green ship anchored mid-river, almost free of cars, with a musical fountain at my bow and a princess's ruined convent at my heart.",
+    "photoChallenge": "Find the musical fountain or the old water tower and photograph it with trees in the frame.",
+    "mlKitLabels": [
+      "Park",
+      "Plant",
+      "Flora",
+      "Garden",
+      "Tower"
+    ],
+    "funFact": "The island is named after Princess Margaret, daughter of King Béla IV, who lived in its Dominican convent. The ruins are still there."
+  },
+  {
+    "id": 4204320,
+    "cityId": "budapest",
+    "name": "Matthias Church",
+    "lat": 47.501944,
+    "lon": 19.034167,
+    "description": "Catholic church in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/MatyasTemplomFotoThalerTamas20162.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=4204320",
+    "interests": [
+      "religion",
+      "architecture"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 75,
+    "riddle": "My roof is a quilt of glazed tiles in diamond patterns. Two kings were crowned under it, and for a century and a half I served as a mosque.",
+    "photoChallenge": "Photograph the colorful patterned tile roof.",
+    "mlKitLabels": [
+      "Church",
+      "Roof",
+      "Tile",
+      "Pattern",
+      "Tower"
+    ],
+    "funFact": "Franz Joseph and Elisabeth were crowned here in 1867. During Ottoman rule the church was converted into the city's main mosque."
+  },
+  {
+    "id": 31440585,
+    "cityId": "budapest",
+    "name": "Matthias Fountain",
+    "lat": 47.49617,
+    "lon": 19.03908,
+    "description": "Monument in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/M%C3%A1ty%C3%A1s_k%C3%BAt.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=31440585",
+    "interests": [
+      "art",
+      "history"
+    ],
+    "visitMinutes": 15,
+    "unlockRadiusMeters": 60,
+    "riddle": "A king in hunting gear stands above a pool with his hounds. Toss a coin in, and legend says you'll come back.",
+    "photoChallenge": "Photograph the hunter-king with one of his dogs.",
+    "mlKitLabels": [
+      "Statue",
+      "Monument",
+      "Dog"
+    ],
+    "funFact": "Alajos Stróbl's fountain (1904) is nicknamed the Trevi Fountain of Budapest."
+  },
+  {
+    "id": 2673462,
+    "cityId": "budapest",
+    "name": "Museum of Fine Arts",
+    "lat": 47.51587,
+    "lon": 19.07678,
+    "description": "Art museum in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Budapest_Fine_Arts_Museum_R01.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2673462",
+    "interests": [
+      "art"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 75,
+    "riddle": "Behind my Greek temple front hang Old Masters from Spain and Italy. Across the square, my twin mirrors my columns.",
+    "photoChallenge": "Capture the columned entrance with its triangular pediment.",
+    "mlKitLabels": [
+      "Museum",
+      "Building",
+      "Palace"
+    ],
+    "funFact": "Opened in 1906, it holds one of the finest collections of Spanish painting outside Spain, including several works by El Greco."
+  },
+  {
+    "id": 3984943,
+    "cityId": "budapest",
+    "name": "Rudas Baths",
+    "lat": 47.489092,
+    "lon": 19.047867,
+    "description": "Thermal bath in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Rudas_gyogyfurdo_P7290076-1000.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=3984943",
+    "interests": [
+      "history",
+      "nature"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 75,
+    "riddle": "Under my octagonal dome, light falls through colored glass onto a pool the Ottomans built over 450 years ago.",
+    "photoChallenge": "Photograph the bath building by the river or the view from its rooftop pool.",
+    "mlKitLabels": [
+      "Pool",
+      "Building",
+      "Bathing",
+      "Swimming"
+    ],
+    "funFact": "The Turkish bath dates to 1566. Today it also has a rooftop hot tub with a view over the Danube."
+  },
+  {
+    "id": 9052076,
+    "cityId": "budapest",
+    "name": "Shoes on the Danube Bank",
+    "lat": 47.503903,
+    "lon": 19.044783,
+    "description": "Memorial in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Shoes_Danube_Promenade_IMGP1297.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=9052076",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 15,
+    "unlockRadiusMeters": 75,
+    "riddle": "At the water's edge, sixty pairs of iron boots and slippers wait for owners who never came back.",
+    "photoChallenge": "Respectfully photograph the iron shoes with the river behind them. No selfies here.",
+    "mlKitLabels": [
+      "Shoe",
+      "River",
+      "Metal",
+      "Monument"
+    ],
+    "funFact": "Created in 2005 by Can Togay and Gyula Pauer for the people shot into the Danube by the Arrow Cross militia in 1944 and 1945."
+  },
+  {
+    "id": 1033919,
+    "cityId": "budapest",
+    "name": "St. Stephen's Basilica",
+    "lat": 47.500833,
+    "lon": 19.053889,
+    "description": "Church in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Budapest_Szent_Istvan_Bazilika_R01.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1033919",
+    "interests": [
+      "religion",
+      "architecture",
+      "history"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 100,
+    "riddle": "I stand exactly as tall as the Parliament, so neither church nor state looks down on the other. Inside I keep a king's right hand.",
+    "photoChallenge": "Capture the whole front facade with both bell towers in the frame.",
+    "mlKitLabels": [
+      "Church",
+      "Cathedral",
+      "Building",
+      "Tower"
+    ],
+    "funFact": "Both the basilica and the Parliament are 96 m tall, a nod to 896, the traditional date of the Hungarian conquest of the Carpathian Basin."
+  },
+  {
+    "id": 64739449,
+    "cityId": "budapest",
+    "name": "Statue of Columbo",
+    "lat": 47.5126,
+    "lon": 19.0489,
+    "description": "Statue of Lt. Columbo",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/G%C3%A9zaDezs%C5%91Fekete-Columbo-Detail2.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=64739449",
+    "interests": [
+      "quirky",
+      "art"
+    ],
+    "visitMinutes": 15,
+    "unlockRadiusMeters": 50,
+    "riddle": "Just one more thing: a rumpled detective in a trench coat stands on a street named after a man with his surname. His dog waits at his feet.",
+    "photoChallenge": "Photograph the detective and his dog together.",
+    "mlKitLabels": [
+      "Statue",
+      "Dog",
+      "Monument"
+    ],
+    "funFact": "Put up in 2014 on Falk Miksa Street. The street honors a 19th-century politician who is no known relation of actor Peter Falk."
+  },
+  {
+    "id": 55465278,
+    "cityId": "budapest",
+    "name": "Szimpla Kert",
+    "lat": 47.497,
+    "lon": 19.0632,
+    "description": "Building in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Szimpla_Kert_Trabant.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=55465278",
+    "interests": [
+      "food",
+      "quirky"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 50,
+    "riddle": "I'm a 'simple garden' grown inside a crumbling old building: bathtubs for seats, a car for a table, and a farmers' market on Sundays.",
+    "photoChallenge": "Find the old Trabant car inside and photograph it.",
+    "mlKitLabels": [
+      "Car",
+      "Vehicle",
+      "Bar",
+      "Building"
+    ],
+    "funFact": "Szimpla Kert is considered the first ruin bar, the bars built in abandoned buildings of the old Jewish Quarter."
+  },
+  {
+    "id": 1004958,
+    "cityId": "budapest",
+    "name": "Széchenyi Chain Bridge",
+    "lat": 47.498889,
+    "lon": 19.043611,
+    "description": "Oldest bridge in Budapest",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1004958",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 150,
+    "riddle": "Stone lions guard my ends. I was the first to tie Buda and Pest together, years before they shared one name.",
+    "photoChallenge": "Photograph one of the stone lions with the bridge's chains behind it.",
+    "mlKitLabels": [
+      "Bridge",
+      "Statue",
+      "River",
+      "Infrastructure",
+      "Sky"
+    ],
+    "funFact": "Opened in 1849, it was the first permanent bridge across the Danube in Budapest. Buda, Pest and Óbuda only merged into one city in 1873."
+  },
+  {
+    "id": 2613263,
+    "cityId": "budapest",
+    "name": "Széchenyi thermal bath",
+    "lat": 47.518611,
+    "lon": 19.081944,
+    "description": "Historic site in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Budapest_Sz%C3%A9chenyi_Baths_R02.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2613263",
+    "interests": [
+      "nature",
+      "architecture",
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "Steam rises from my yellow courtyard even in snow, and old men play chess half-submerged in my water.",
+    "photoChallenge": "Photograph the steaming outdoor pool (no close-ups of strangers).",
+    "mlKitLabels": [
+      "Pool",
+      "Swimming",
+      "Bathing",
+      "Leisure",
+      "Building"
+    ],
+    "funFact": "Opened in 1913, it is one of the largest medicinal bath complexes in Europe, fed by natural thermal springs."
+  },
+  {
+    "id": 39721747,
+    "cityId": "budapest",
+    "name": "Tomb of Gül Baba",
+    "lat": 47.516,
+    "lon": 19.0349,
+    "description": "Tomb in Budapest, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/G%C3%BCl-Baba_t%C3%BCrb%C3%A9je.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=39721747",
+    "interests": [
+      "history",
+      "religion",
+      "quirky"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 75,
+    "riddle": "On the Hill of Roses rests the 'Father of Roses', a dervish poet who died in 1541.",
+    "photoChallenge": "Photograph the octagonal tomb surrounded by its rose garden.",
+    "mlKitLabels": [
+      "Building",
+      "Garden",
+      "Flower",
+      "Mosque",
+      "Monument"
+    ],
+    "funFact": "Gül Baba's tomb is the northernmost Islamic pilgrimage site in the world."
+  },
+  {
+    "id": 2254072,
+    "cityId": "budapest",
+    "name": "Vajdahunyad Castle",
+    "lat": 47.515278,
+    "lon": 19.081944,
+    "description": "Castle in Budapest City Park, Hungary",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Vajdahunyad_v%C3%A1ra_Budapest_September_2013.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2254072",
+    "interests": [
+      "architecture",
+      "history",
+      "quirky"
+    ],
+    "visitMinutes": 40,
+    "unlockRadiusMeters": 150,
+    "riddle": "I'm a castle made of copies: Romanesque, Gothic, Renaissance and Baroque. My first version was cardboard and wood, built for a nation's 1,000th birthday.",
+    "photoChallenge": "Find the hooded statue of Anonymous in the courtyard and photograph him.",
+    "mlKitLabels": [
+      "Statue",
+      "Castle",
+      "Monument",
+      "Building"
+    ],
+    "funFact": "Built for the 1896 Millennial Exhibition, it was so popular that it was rebuilt in stone. Touching Anonymous's pen is said to bring writing luck."
+  },
+  {
+    "id": 2030415,
+    "cityId": "budapest",
+    "name": "Zero Kilometre Stone",
+    "lat": 47.498056,
+    "lon": 19.04,
+    "description": "Marker for central kilometre in Budapest",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/0_km_monument_Budapest.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2030415",
+    "interests": [
+      "quirky",
+      "history"
+    ],
+    "visitMinutes": 10,
+    "unlockRadiusMeters": 50,
+    "riddle": "I'm a number carved in stone, and every road in the country counts its distance from me.",
+    "photoChallenge": "Photograph the giant stone zero.",
+    "mlKitLabels": [
+      "Monument",
+      "Statue",
+      "Rock"
+    ],
+    "funFact": "The 3 m limestone zero by Miklós Borsos was put up in 1975 at the Buda end of the Chain Bridge."
+  },
+  {
+    "id": 747154,
+    "cityId": "vienna",
+    "name": "Belvedere",
+    "lat": 48.194167,
+    "lon": 16.380278,
+    "description": "Historic building complex in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Palacio_Belvedere%2C_Viena%2C_Austria%2C_2020-02-01%2C_DD_93-95_HDR.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=747154",
+    "interests": [
+      "art",
+      "history",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 200,
+    "riddle": "Two baroque palaces face each other across terraced gardens. In the upper one hangs a golden kiss.",
+    "photoChallenge": "Photograph the Upper palace reflected in the pond in front of it.",
+    "mlKitLabels": [
+      "Palace",
+      "Building",
+      "Garden",
+      "Lake",
+      "Park"
+    ],
+    "funFact": "Built for Prince Eugene of Savoy, the Upper Belvedere now holds Klimt's The Kiss."
+  },
+  {
+    "id": 2951090,
+    "cityId": "vienna",
+    "name": "Café Central",
+    "lat": 48.210278,
+    "lon": 16.365278,
+    "description": "Coffee house in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Palais_Ferstel.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2951090",
+    "interests": [
+      "food",
+      "history"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 50,
+    "riddle": "Revolutionaries, poets and psychoanalysts argued under my vaulted ceilings. A life-size writer still sits by the door.",
+    "photoChallenge": "Photograph your coffee or cake under the vaulted ceiling.",
+    "mlKitLabels": [
+      "Coffee",
+      "Cake",
+      "Cup",
+      "Cappuccino",
+      "Tableware",
+      "Food"
+    ],
+    "funFact": "Opened in 1876, the café counted Leon Trotsky and Sigmund Freud among its regulars."
+  },
+  {
+    "id": 1651794,
+    "cityId": "vienna",
+    "name": "Hofburg",
+    "lat": 48.206389,
+    "lon": 16.365278,
+    "description": "Imperial palace in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Wien_-_Neue_Hofburg.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1651794",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 150,
+    "riddle": "Emperors ruled from my wings for over 600 years. Today a president works here and white horses dance in my riding hall.",
+    "photoChallenge": "Photograph the curved New Castle wing on Heldenplatz.",
+    "mlKitLabels": [
+      "Palace",
+      "Building",
+      "Castle",
+      "Statue"
+    ],
+    "funFact": "The Hofburg houses the Austrian president's offices and the Spanish Riding School with its Lipizzaner horses."
+  },
+  {
+    "id": 1651220,
+    "cityId": "vienna",
+    "name": "Hundertwasserhaus",
+    "lat": 48.207222,
+    "lon": 16.394167,
+    "description": "Expressionist apartment house in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Wien_-_Hundertwasserhaus_(03).JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1651220",
+    "interests": [
+      "architecture",
+      "quirky",
+      "art"
+    ],
+    "visitMinutes": 20,
+    "unlockRadiusMeters": 60,
+    "riddle": "I have no straight lines. My floors roll like hills and trees grow out of my windows.",
+    "photoChallenge": "Photograph the colorful wavy facade with trees sprouting from it.",
+    "mlKitLabels": [
+      "Building",
+      "Pattern",
+      "Plant",
+      "Roof",
+      "Wall"
+    ],
+    "funFact": "Designed by artist Friedensreich Hundertwasser and finished in 1985, it is public housing, and people still live there."
+  },
+  {
+    "id": 609424,
+    "cityId": "vienna",
+    "name": "Imperial Crypt",
+    "lat": 48.205556,
+    "lon": 16.369722,
+    "description": "Burial chamber beneath the Capuchin Church and monastery in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Kapuzinerkirche_77198_in_A-1010_Wien.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=609424",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 60,
+    "riddle": "Beneath a plain church, emperors sleep in ornate metal coffins. To be let in, each had to admit he was just 'a poor sinner'.",
+    "photoChallenge": "Photograph the plain facade of the Capuchin Church above the crypt.",
+    "mlKitLabels": [
+      "Church",
+      "Building"
+    ],
+    "funFact": "The Habsburgs have been buried here since 1633. The knocking ceremony at the door was last performed in 2011."
+  },
+  {
+    "id": 1246704,
+    "cityId": "vienna",
+    "name": "Karlskirche",
+    "lat": 48.198281,
+    "lon": 16.3719,
+    "description": "Church in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Karlskirche_Abendsonne_1.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1246704",
+    "interests": [
+      "religion",
+      "architecture"
+    ],
+    "visitMinutes": 40,
+    "unlockRadiusMeters": 75,
+    "riddle": "Two columns spiral with carved stories, a green dome rises over a pool, and an emperor promised me during a plague.",
+    "photoChallenge": "Photograph the church and its reflection in the pool in front.",
+    "mlKitLabels": [
+      "Church",
+      "Building",
+      "Cathedral",
+      "Pool",
+      "Tower"
+    ],
+    "funFact": "Emperor Charles VI vowed to build it after the plague of 1713. It is dedicated to Saint Charles Borromeo."
+  },
+  {
+    "id": 1010262,
+    "cityId": "vienna",
+    "name": "Kunsthistorisches Museum",
+    "lat": 48.203881,
+    "lon": 16.3616,
+    "description": "Art museum in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Cupola_of_Kunsthistorisches_Museum_Vienna.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1010262",
+    "interests": [
+      "art",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 75,
+    "riddle": "I face my identical twin across a square where an empress sits enthroned. Inside, a Tower of Babel is still unfinished.",
+    "photoChallenge": "Photograph the museum's dome from Maria-Theresien-Platz.",
+    "mlKitLabels": [
+      "Museum",
+      "Building",
+      "Palace",
+      "Statue"
+    ],
+    "funFact": "Opened in 1891, it has the world's largest collection of paintings by Pieter Bruegel the Elder, including The Tower of Babel."
+  },
+  {
+    "id": 277933,
+    "cityId": "vienna",
+    "name": "Musikverein",
+    "lat": 48.200556,
+    "lon": 16.372222,
+    "description": "Concert hall in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Wien_-_Haus_des_Wiener_Musikvereins_(1).JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=277933",
+    "interests": [
+      "music",
+      "architecture"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 75,
+    "riddle": "Every New Year's Day, millions watch a concert from my Golden Hall, one of the best-sounding rooms on Earth.",
+    "photoChallenge": "Photograph the building's columned facade.",
+    "mlKitLabels": [
+      "Building",
+      "Palace",
+      "Concert"
+    ],
+    "funFact": "Opened in 1870, it is home to the Vienna Philharmonic and its televised New Year's Concert."
+  },
+  {
+    "id": 1684077,
+    "cityId": "vienna",
+    "name": "Naschmarkt",
+    "lat": 48.1989,
+    "lon": 16.3636,
+    "description": "Square and market in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Wien_-_Naschmarkt.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1684077",
+    "interests": [
+      "food"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 250,
+    "riddle": "Built over a river that was vaulted underground, I'm a long lane of stalls where Vienna comes to snack.",
+    "photoChallenge": "Photograph a stall piled with spices, olives or fruit.",
+    "mlKitLabels": [
+      "Food",
+      "Fruit",
+      "Vegetable",
+      "Cuisine"
+    ],
+    "funFact": "On Saturdays a flea market sets up at its southern end."
+  },
+  {
+    "id": 1472741,
+    "cityId": "vienna",
+    "name": "Natural History Museum",
+    "lat": 48.2052,
+    "lon": 16.3599,
+    "description": "Museum in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Wien_-_Naturhistorisches_Museum_(4).JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1472741",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 75,
+    "riddle": "Across from my twin, I keep dinosaur bones and a tiny limestone woman about 30,000 years old.",
+    "photoChallenge": "Photograph the museum facade or a dinosaur skeleton inside.",
+    "mlKitLabels": [
+      "Museum",
+      "Building",
+      "Dinosaur",
+      "Palace"
+    ],
+    "funFact": "Its most famous object is the Venus of Willendorf, a figurine roughly 29,500 years old."
+  },
+  {
+    "id": 165202,
+    "cityId": "vienna",
+    "name": "Schönbrunn Palace",
+    "lat": 48.184516,
+    "lon": 16.311865,
+    "description": "Palace in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=165202",
+    "interests": [
+      "history",
+      "architecture",
+      "nature"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 250,
+    "riddle": "Named after a 'beautiful spring', I was the Habsburgs' summer home. A six-year-old Mozart once played in my Hall of Mirrors.",
+    "photoChallenge": "Photograph the yellow palace facade, or climb to the Gloriette for the view back down.",
+    "mlKitLabels": [
+      "Palace",
+      "Building",
+      "Garden",
+      "Park",
+      "Castle"
+    ],
+    "funFact": "Its park includes Tiergarten Schönbrunn, founded in 1752, the oldest zoo still operating in the world."
+  },
+  {
+    "id": 17378348,
+    "cityId": "vienna",
+    "name": "Secession Building",
+    "lat": 48.200395,
+    "lon": 16.365934,
+    "description": "Art Exhibition pavilion in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Secession_2016%2C_Vienna.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=17378348",
+    "interests": [
+      "art",
+      "architecture"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 60,
+    "riddle": "Locals call my gilded dome 'the golden cabbage'. Above my door: to every age its art, to art its freedom.",
+    "photoChallenge": "Photograph the golden leaf dome.",
+    "mlKitLabels": [
+      "Building",
+      "Pattern",
+      "Metal"
+    ],
+    "funFact": "Built in 1897-98 for the Vienna Secession artists, it houses Gustav Klimt's Beethoven Frieze."
+  },
+  {
+    "id": 214393,
+    "cityId": "vienna",
+    "name": "St. Stephen's Cathedral",
+    "lat": 48.2085,
+    "lon": 16.373,
+    "description": "Church in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Wien_-_Stephansdom_(1).JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=214393",
+    "interests": [
+      "religion",
+      "architecture",
+      "history"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 75,
+    "riddle": "A zigzag of glazed tiles covers my steep roof, with a double-headed eagle on one side. Locals call my south tower 'Steffl'.",
+    "photoChallenge": "Photograph the patterned tile roof from the square below.",
+    "mlKitLabels": [
+      "Cathedral",
+      "Church",
+      "Roof",
+      "Tile",
+      "Pattern",
+      "Tower"
+    ],
+    "funFact": "Its great bell, the Pummerin, was first cast in 1711 from cannons captured from the Ottoman army."
+  },
+  {
+    "id": 5474869,
+    "cityId": "vienna",
+    "name": "Vienna City Hall",
+    "lat": 48.2108,
+    "lon": 16.3574,
+    "description": "19th-century Neo-Gothic city hall in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Wien_Rathaus_hochaufl%C3%B6send.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=5474869",
+    "interests": [
+      "architecture",
+      "history"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 120,
+    "riddle": "An iron knight stands guard on my central tower. In winter my park turns into a skating rink and a Christmas market.",
+    "photoChallenge": "Photograph the Neo-Gothic facade and central tower.",
+    "mlKitLabels": [
+      "Building",
+      "Tower",
+      "Palace",
+      "Castle"
+    ],
+    "funFact": "Completed in 1883, it was designed by Friedrich von Schmidt. The knight on top is known as the Rathausmann."
+  },
+  {
+    "id": 379066,
+    "cityId": "vienna",
+    "name": "Vienna State Opera",
+    "lat": 48.203333,
+    "lon": 16.369167,
+    "description": "Opera house in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Wiener_Staatsoper_Front.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=379066",
+    "interests": [
+      "music",
+      "architecture"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 75,
+    "riddle": "I opened on the Ring in 1869 with Mozart. Once a year my stage becomes a ballroom.",
+    "photoChallenge": "Photograph the arched loggia facade facing the Ringstrasse.",
+    "mlKitLabels": [
+      "Building",
+      "Palace",
+      "Concert"
+    ],
+    "funFact": "The first performance was Mozart's Don Giovanni. Each winter the auditorium is converted for the Vienna Opera Ball."
+  },
+  {
+    "id": 1407165,
+    "cityId": "vienna",
+    "name": "Wiener Riesenrad",
+    "lat": 48.216651,
+    "lon": 16.395949,
+    "description": "Ferris wheel in Vienna, Austria",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Wien_Riesenrad.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1407165",
+    "interests": [
+      "nature",
+      "quirky",
+      "history"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 100,
+    "riddle": "I've been turning since 1897, carrying red cabins above an amusement park. Spies met in me in a famous black-and-white film.",
+    "photoChallenge": "Photograph the giant wheel with its red cabins.",
+    "mlKitLabels": [
+      "Ferris wheel",
+      "Sky",
+      "Fun",
+      "Leisure"
+    ],
+    "funFact": "The wheel plays a key role in the 1949 film The Third Man."
+  },
+  {
+    "id": 515933,
+    "cityId": "prague",
+    "name": "Charles Bridge",
+    "lat": 50.086389,
+    "lon": 14.411944,
+    "description": "Medieval stone arch bridge across the Vltava river in Prague, Czechia",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=515933",
+    "interests": [
+      "history",
+      "architecture",
+      "art"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 150,
+    "riddle": "Thirty saints line my parapets. Touch the bronze plaque of the one thrown into the river, and you'll come back.",
+    "photoChallenge": "Photograph the row of statues with a bridge tower in the distance.",
+    "mlKitLabels": [
+      "Bridge",
+      "Statue",
+      "River",
+      "Tower"
+    ],
+    "funFact": "Construction began in 1357 under Charles IV. Until 1841 it was the only bridge across the Vltava in Prague."
+  },
+  {
+    "id": 5378702,
+    "cityId": "prague",
+    "name": "Church of Our Lady before Týn",
+    "lat": 50.08771,
+    "lon": 14.4227,
+    "description": "Church in Prague, Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Prague_07-2016_View_from_Old_Town_Hall_Tower_img2.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=5378702",
+    "interests": [
+      "religion",
+      "architecture"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 75,
+    "riddle": "My two spiky Gothic towers loom over the Old Town Square, but at street level I hide behind houses.",
+    "photoChallenge": "Photograph the twin spiky towers above the square.",
+    "mlKitLabels": [
+      "Church",
+      "Tower",
+      "Cathedral",
+      "Building"
+    ],
+    "funFact": "The astronomer Tycho Brahe is buried inside."
+  },
+  {
+    "id": 1882536,
+    "cityId": "prague",
+    "name": "Dancing House",
+    "lat": 50.075556,
+    "lon": 14.414167,
+    "description": "Building in Prague, Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Tanzendes_Haus_2023.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1882536",
+    "interests": [
+      "architecture",
+      "quirky"
+    ],
+    "visitMinutes": 20,
+    "unlockRadiusMeters": 60,
+    "riddle": "Nicknamed after a Hollywood duo who danced across the screen, I'm a glass tower leaning into my stone partner on the riverbank.",
+    "photoChallenge": "Photograph the curving glass tower from the riverbank.",
+    "mlKitLabels": [
+      "Building",
+      "Skyscraper",
+      "Pattern",
+      "Metal"
+    ],
+    "funFact": "Designed by Vlado Milunić and Frank Gehry and finished in 1996. It is nicknamed Fred and Ginger."
+  },
+  {
+    "id": 1434939,
+    "cityId": "prague",
+    "name": "Estates Theatre",
+    "lat": 50.086111,
+    "lon": 14.423889,
+    "description": "Theatre in Prague, Czechia",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Stavovsk%C3%A9_divadlo_vstup_2.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1434939",
+    "interests": [
+      "music",
+      "history"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 60,
+    "riddle": "Mozart himself conducted the premiere of a famous opera about a seducer on my stage in 1787.",
+    "photoChallenge": "Photograph the green-and-cream theater facade.",
+    "mlKitLabels": [
+      "Building",
+      "Palace"
+    ],
+    "funFact": "Don Giovanni premiered here on 29 October 1787."
+  },
+  {
+    "id": 53699373,
+    "cityId": "prague",
+    "name": "Head of Franz Kafka",
+    "lat": 50.081667,
+    "lon": 14.420833,
+    "description": "Sculpture in Prague, Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/David-%C4%8Cern%C3%BD%2C-Franz-Kafka%2C-opposite_orientation-2014).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=53699373",
+    "interests": [
+      "quirky",
+      "art"
+    ],
+    "visitMinutes": 15,
+    "unlockRadiusMeters": 60,
+    "riddle": "Dozens of rotating steel slices spin apart and realign to form the face of a writer who once worked nearby.",
+    "photoChallenge": "Photograph the head when its slices line up into a face.",
+    "mlKitLabels": [
+      "Statue",
+      "Metal",
+      "Monument",
+      "Pattern"
+    ],
+    "funFact": "David Černý's kinetic sculpture was installed in 2014 outside the Quadrio shopping center."
+  },
+  {
+    "id": 18109,
+    "cityId": "prague",
+    "name": "Lennon Wall",
+    "lat": 50.086242,
+    "lon": 14.406947,
+    "description": "Wall in Prague, Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Lennon_Wall%2C_August_2014.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=18109",
+    "interests": [
+      "quirky",
+      "art",
+      "music"
+    ],
+    "visitMinutes": 20,
+    "unlockRadiusMeters": 60,
+    "riddle": "The secret police painted over me again and again. Now I'm covered in graffiti, lyrics and peace signs for a Beatle.",
+    "photoChallenge": "Photograph a colorful section of the wall with lyrics or a peace sign.",
+    "mlKitLabels": [
+      "Wall",
+      "Poster",
+      "Pattern",
+      "Comics"
+    ],
+    "funFact": "Graffiti inspired by John Lennon began appearing here after his death in 1980."
+  },
+  {
+    "id": 14282081,
+    "cityId": "prague",
+    "name": "Municipal House",
+    "lat": 50.08762,
+    "lon": 14.42824,
+    "description": "Concert hall in Prague, Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Jugendstil_Prag_Gemeindehaus_1.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=14282081",
+    "interests": [
+      "music",
+      "architecture",
+      "art"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 60,
+    "riddle": "Independence was declared from my halls in 1918. Inside, a concert hall is named after a composer who set a river to music.",
+    "photoChallenge": "Photograph the Art Nouveau mosaic above the main entrance.",
+    "mlKitLabels": [
+      "Building",
+      "Palace",
+      "Pattern",
+      "Tile"
+    ],
+    "funFact": "Opened in 1912, it houses Smetana Hall. Alfons Mucha decorated one of its rooms."
+  },
+  {
+    "id": 1573526,
+    "cityId": "prague",
+    "name": "Old New Synagogue",
+    "lat": 50.09,
+    "lon": 14.418611,
+    "description": "Medieval synagogue in Prague, Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Prague_Praha_2014_Holmstad_Den_gammelnye_synagogen.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1573526",
+    "interests": [
+      "religion",
+      "history"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 60,
+    "riddle": "I'm Europe's oldest active house of prayer of my kind, and legend says a clay giant sleeps in my attic.",
+    "photoChallenge": "Photograph the building's steep brick gable.",
+    "mlKitLabels": [
+      "Building",
+      "Brick",
+      "Roof",
+      "Church"
+    ],
+    "funFact": "Completed around 1270, it is the oldest active synagogue in Europe and the setting of the Golem legend."
+  },
+  {
+    "id": 1633277,
+    "cityId": "prague",
+    "name": "Petřín Lookout Tower",
+    "lat": 50.083544,
+    "lon": 14.39505,
+    "description": "Tower in Prague, Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Pet%C5%99%C3%ADnsk%C3%A1_rozhledna%2C_Prague.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1633277",
+    "interests": [
+      "nature",
+      "architecture"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 100,
+    "riddle": "Inspired by a famous Paris tower, I'm a fifth of its height, but standing on a hill puts my top higher above sea level.",
+    "photoChallenge": "Photograph the tower, or the city view from the top.",
+    "mlKitLabels": [
+      "Tower",
+      "Sky",
+      "Skyline",
+      "Park"
+    ],
+    "funFact": "Built in 1891 for the Jubilee Exhibition, two years after the Eiffel Tower."
+  },
+  {
+    "id": 56508120,
+    "cityId": "prague",
+    "name": "Piss (David Černý sculpture)",
+    "lat": 50.0881,
+    "lon": 14.4102,
+    "description": "Sculpture by David Černý in Prague, Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Cern%C3%BDPeeingStatues.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=56508120",
+    "interests": [
+      "quirky",
+      "art"
+    ],
+    "visitMinutes": 10,
+    "unlockRadiusMeters": 50,
+    "riddle": "Two bronze men stand in a pond shaped like their country, writing quotations with their stream.",
+    "photoChallenge": "Photograph the two bronze figures in their pool.",
+    "mlKitLabels": [
+      "Statue",
+      "Metal",
+      "Monument"
+    ],
+    "funFact": "Another David Černý work (2004), outside the Franz Kafka Museum."
+  },
+  {
+    "id": 24785109,
+    "cityId": "prague",
+    "name": "Powder Tower",
+    "lat": 50.087222,
+    "lon": 14.427778,
+    "description": "Tower in Prague, Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Prag_Pulverturm.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=24785109",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "visitMinutes": 15,
+    "unlockRadiusMeters": 60,
+    "riddle": "I was a city gate, then a store for something explosive, which gave me my name. Kings passed under me on their way to be crowned.",
+    "photoChallenge": "Photograph the dark Gothic tower from the street.",
+    "mlKitLabels": [
+      "Tower",
+      "Building",
+      "Castle"
+    ],
+    "funFact": "Begun in 1475, the tower marks the start of the Royal Route to Prague Castle."
+  },
+  {
+    "id": 672020,
+    "cityId": "prague",
+    "name": "Prague Castle",
+    "lat": 50.09,
+    "lon": 14.4,
+    "description": "Historic building in the Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Karl%C5%AFv_most_Praha%2C_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=672020",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 250,
+    "riddle": "I'm the largest ancient castle complex in the world. Kings, emperors and now a president have lived here, and my guards change every hour.",
+    "photoChallenge": "Photograph a castle gate with its guard, or the view over the city.",
+    "mlKitLabels": [
+      "Castle",
+      "Palace",
+      "Building",
+      "Skyline"
+    ],
+    "funFact": "Guinness World Records lists it as the largest ancient castle complex in the world."
+  },
+  {
+    "id": 684873,
+    "cityId": "prague",
+    "name": "Prague astronomical clock",
+    "lat": 50.087008,
+    "lon": 14.420917,
+    "description": "Medieval astronomical clock in the Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Astronomical_Clock_(8341899828).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=684873",
+    "interests": [
+      "history",
+      "quirky"
+    ],
+    "visitMinutes": 20,
+    "unlockRadiusMeters": 60,
+    "riddle": "Every hour a skeleton rings his bell and the apostles parade past my little windows, as they have since 1410.",
+    "photoChallenge": "Photograph the clock face (on the hour if you can).",
+    "mlKitLabels": [
+      "Clock",
+      "Tower",
+      "Building"
+    ],
+    "funFact": "Installed in 1410, it is the oldest astronomical clock still in operation."
+  },
+  {
+    "id": 429421,
+    "cityId": "prague",
+    "name": "St. Vitus Cathedral",
+    "lat": 50.090833,
+    "lon": 14.400556,
+    "description": "Church in Prague, Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/PragueCathedral03.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=429421",
+    "interests": [
+      "religion",
+      "architecture",
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "Begun in 1344 and finished almost 600 years later, I keep the crown jewels behind a door with seven locks.",
+    "photoChallenge": "Photograph the Gothic west facade with its twin spires.",
+    "mlKitLabels": [
+      "Cathedral",
+      "Church",
+      "Tower",
+      "Building"
+    ],
+    "funFact": "The cathedral was completed in 1929. One of its stained-glass windows was designed by Alfons Mucha."
+  },
+  {
+    "id": 1696995,
+    "cityId": "prague",
+    "name": "U Fleků",
+    "lat": 50.0788,
+    "lon": 14.4172,
+    "description": "Restaurant in Prague , Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Prag%2C_U_Flek%C5%AF_--_2019_--_6735.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1696995",
+    "interests": [
+      "food",
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 50,
+    "riddle": "Behind an ornate clock above my door, a dark lager has been brewed in my courtyard halls for over 500 years.",
+    "photoChallenge": "Photograph the decorated clock above the entrance, or your drink.",
+    "mlKitLabels": [
+      "Clock",
+      "Building",
+      "Alcohol",
+      "Bar",
+      "Cup"
+    ],
+    "funFact": "Beer has been brewed at U Fleků since at least 1499."
+  },
+  {
+    "id": 831652,
+    "cityId": "prague",
+    "name": "Vyšehrad",
+    "lat": 50.064167,
+    "lon": 14.419444,
+    "description": "Historic fort in Prague, Czech Republic",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Parn%C3%ADk_Vy%C5%A1ehrad_pod_Vy%C5%A1ehradem.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=831652",
+    "interests": [
+      "history",
+      "nature"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 250,
+    "riddle": "Legend says a princess on my cliff foresaw a great city. Today composers and poets rest in my cemetery above the river.",
+    "photoChallenge": "Photograph the twin spires of the basilica or the river view from the walls.",
+    "mlKitLabels": [
+      "Church",
+      "Castle",
+      "River",
+      "Tower",
+      "Wall"
+    ],
+    "funFact": "Antonín Dvořák and Bedřich Smetana are buried in the Vyšehrad cemetery."
+  },
+  {
+    "id": 1037273,
+    "cityId": "prague",
+    "name": "Wenceslas Square",
+    "lat": 50.081389,
+    "lon": 14.4275,
+    "description": "City square in Prague, Czechia",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Prague_Praha_2014_Holmstad_Vaclavplassen_i_nybyen_Nove_Mesto_flott.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=1037273",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 250,
+    "riddle": "More boulevard than square, I've hosted protests that toppled a regime. A saint on horseback watches from my top end.",
+    "photoChallenge": "Photograph the horseman statue with the museum behind him.",
+    "mlKitLabels": [
+      "Statue",
+      "Monument",
+      "Horse",
+      "Building"
+    ],
+    "funFact": "The mass demonstrations of the 1989 Velvet Revolution took place here."
+  },
+  {
+    "id": 2482,
+    "cityId": "paris",
+    "name": "Arc de Triomphe",
+    "lat": 48.873778,
+    "lon": 2.295028,
+    "description": "Triumphal arch in Paris, France",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2482",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 100,
+    "riddle": "Twelve avenues radiate from me like a star, and under my vault burns a flame for an unknown soldier.",
+    "photoChallenge": "Photograph the arch from the Champs-Élysées side.",
+    "mlKitLabels": [
+      "Monument",
+      "Building",
+      "Statue",
+      "Sky"
+    ],
+    "funFact": "Napoleon commissioned it in 1806. It was completed in 1836."
+  },
+  {
+    "id": 2938387,
+    "cityId": "paris",
+    "name": "Café de Flore",
+    "lat": 48.854167,
+    "lon": 2.332639,
+    "description": "One of the oldest coffeehouses in Paris",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Caf%C3%A9_de_Flore%2C_172_boulevard_Saint-Germain%2C_Paris_6e.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2938387",
+    "interests": [
+      "food",
+      "history"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 50,
+    "riddle": "On a Left Bank corner, philosophers once wrote all day at my tables to keep warm. My rival, named after two Chinese figurines, sits next door.",
+    "photoChallenge": "Photograph your coffee, or the café's terrace and sign.",
+    "mlKitLabels": [
+      "Coffee",
+      "Cup",
+      "Cappuccino",
+      "Tableware",
+      "Food",
+      "Building"
+    ],
+    "funFact": "Jean-Paul Sartre and Simone de Beauvoir spent their days writing here during the Second World War."
+  },
+  {
+    "id": 9232,
+    "cityId": "paris",
+    "name": "Eiffel Tower",
+    "lat": 48.858222,
+    "lon": 2.2945,
+    "description": "Tower in Paris, France",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Tour_Eiffel_Wikimedia_Commons_(cropped).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=9232",
+    "interests": [
+      "architecture",
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 150,
+    "riddle": "I was built as the entrance to a world's fair and was meant to be temporary. Radio antennas saved me.",
+    "photoChallenge": "Photograph the tower from below, looking up through its iron lattice.",
+    "mlKitLabels": [
+      "Tower",
+      "Metal",
+      "Sky",
+      "Skyline"
+    ],
+    "funFact": "Built for the 1889 Exposition Universelle. Its iron expands in summer heat, so the top shifts by several centimeters."
+  },
+  {
+    "id": 567518,
+    "cityId": "paris",
+    "name": "Jardin du Luxembourg",
+    "lat": 48.846944,
+    "lon": 2.337222,
+    "description": "Gardens of the French Senate in Paris",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/LuxembourgMontparnasse.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=567518",
+    "interests": [
+      "nature"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 250,
+    "riddle": "Children sail toy boats on my pond, senators meet in my palace, and a small Statue of Liberty hides among my trees.",
+    "photoChallenge": "Photograph the palace across the big pond.",
+    "mlKitLabels": [
+      "Garden",
+      "Park",
+      "Palace",
+      "Pool",
+      "Flora"
+    ],
+    "funFact": "The French Senate meets in the Luxembourg Palace at the north end of the garden."
+  },
+  {
+    "id": 62633,
+    "cityId": "paris",
+    "name": "Les Invalides",
+    "lat": 48.855,
+    "lon": 2.3125,
+    "description": "Building complex in Paris, France",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/H%C3%B4tel_des_Invalides_from_the_Eiffel_Tower%2C_23_July_2009.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=62633",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 200,
+    "riddle": "Built as a home for old soldiers, my golden dome now shelters an emperor's tomb.",
+    "photoChallenge": "Photograph the golden dome.",
+    "mlKitLabels": [
+      "Building",
+      "Palace",
+      "Church",
+      "Monument"
+    ],
+    "funFact": "Louis XIV founded it in 1670. Napoleon's tomb lies beneath the dome."
+  },
+  {
+    "id": 3305865,
+    "cityId": "paris",
+    "name": "Louvre Pyramid",
+    "lat": 48.861,
+    "lon": 2.335861,
+    "description": "Glass-and-metal pyramid in Paris, France",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Louvre_Pyramid.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=3305865",
+    "interests": [
+      "art",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "In 1989, critics called me an eyesore in a Renaissance courtyard. Now I'm the doorway to the Mona Lisa.",
+    "photoChallenge": "Photograph the glass pyramid with the palace behind it.",
+    "mlKitLabels": [
+      "Building",
+      "Pattern",
+      "Metal",
+      "Museum"
+    ],
+    "funFact": "Designed by I. M. Pei, the pyramid became the main entrance of the Louvre, the most visited museum in the world."
+  },
+  {
+    "id": 43486,
+    "cityId": "paris",
+    "name": "Moulin Rouge",
+    "lat": 48.884167,
+    "lon": 2.3325,
+    "description": "Cabaret in Paris, France",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Moulin_rouge.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=43486",
+    "interests": [
+      "music",
+      "quirky",
+      "history"
+    ],
+    "visitMinutes": 20,
+    "unlockRadiusMeters": 60,
+    "riddle": "A red windmill that never ground flour turns above the cabaret where a famous high-kicking dance became a sensation.",
+    "photoChallenge": "Photograph the red windmill on the roof.",
+    "mlKitLabels": [
+      "Building",
+      "Neon",
+      "Roof"
+    ],
+    "funFact": "Opened in 1889, the Moulin Rouge is known as the birthplace of the modern can-can."
+  },
+  {
+    "id": 53919,
+    "cityId": "paris",
+    "name": "Musée d'Orsay",
+    "lat": 48.859972,
+    "lon": 2.326527,
+    "description": "Art museum in Paris, France",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Mus%C3%A9e_d'Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=53919",
+    "interests": [
+      "art",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "Trains once ran through my hall. Now Impressionists hang where passengers waited, and a giant clock looks out over the Seine.",
+    "photoChallenge": "Photograph one of the huge station clocks.",
+    "mlKitLabels": [
+      "Clock",
+      "Building",
+      "Museum",
+      "Palace"
+    ],
+    "funFact": "Built as the Gare d'Orsay for the 1900 World's Fair, it opened as a museum in 1986."
+  },
+  {
+    "id": 62233,
+    "cityId": "paris",
+    "name": "Notre-Dame de Paris",
+    "lat": 48.853056,
+    "lon": 2.35,
+    "description": "Cathedral in Paris, France, built 1163–1345",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Notre-Dame_de_Paris%2C_4_October_2017.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=62233",
+    "interests": [
+      "religion",
+      "architecture",
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "Gargoyles watch from my towers. A fire in 2019 brought down my spire, and I reopened in December 2024.",
+    "photoChallenge": "Photograph the west facade with its two towers.",
+    "mlKitLabels": [
+      "Cathedral",
+      "Church",
+      "Tower",
+      "Building"
+    ],
+    "funFact": "In front of the entrance, a bronze star marks Point Zéro, from which road distances in France are measured."
+  },
+  {
+    "id": 67505,
+    "cityId": "paris",
+    "name": "Palais Garnier",
+    "lat": 48.871944,
+    "lon": 2.331667,
+    "description": "Opera house in Paris, France",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Paris_Opera_full_frontal_architecture%2C_May_2009.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=67505",
+    "interests": [
+      "music",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "A phantom haunts my stories, there's a water tank beneath my stage, and Chagall painted my ceiling.",
+    "photoChallenge": "Photograph the golden statues and columns of the main facade.",
+    "mlKitLabels": [
+      "Building",
+      "Palace",
+      "Statue"
+    ],
+    "funFact": "The water reservoir under the building helped inspire The Phantom of the Opera. Chagall's ceiling was added in 1964."
+  },
+  {
+    "id": 62069,
+    "cityId": "paris",
+    "name": "Panthéon",
+    "lat": 48.846111,
+    "lon": 2.345833,
+    "description": "National mausoleum in Paris",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Pantheon_of_Paris_007.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=62069",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 75,
+    "riddle": "Built as a church, I became a tomb for the nation's great. A pendulum swung from my dome to prove the Earth turns.",
+    "photoChallenge": "Photograph the columned front and the dome.",
+    "mlKitLabels": [
+      "Building",
+      "Monument",
+      "Palace",
+      "Church"
+    ],
+    "funFact": "Léon Foucault demonstrated his pendulum here in 1851. Voltaire, Victor Hugo and Marie Curie are buried in the crypt."
+  },
+  {
+    "id": 2936554,
+    "cityId": "paris",
+    "name": "Pont Alexandre III",
+    "lat": 48.86361,
+    "lon": 2.31361,
+    "description": "Deck arch bridge in Paris",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Pont_Alexandre_III_depuis_pont_de_la_Concorde_Paris.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2936554",
+    "interests": [
+      "architecture",
+      "art"
+    ],
+    "visitMinutes": 20,
+    "unlockRadiusMeters": 100,
+    "riddle": "Gilded winged horses top my four pillars. I'm named after a tsar, and his son laid my first stone.",
+    "photoChallenge": "Photograph one of the golden statues on the pillars.",
+    "mlKitLabels": [
+      "Bridge",
+      "Statue",
+      "River",
+      "Sky"
+    ],
+    "funFact": "Tsar Nicholas II laid the foundation stone in 1896. The bridge opened for the 1900 World's Fair."
+  },
+  {
+    "id": 294254,
+    "cityId": "paris",
+    "name": "Sacré-Cœur",
+    "lat": 48.88665,
+    "lon": 2.34295,
+    "description": "Catholic basilica and landmark in Paris, France",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Le_sacre_coeur.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=294254",
+    "interests": [
+      "religion",
+      "nature"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "I gleam white on the city's highest hill because my stone cleans itself when it rains.",
+    "photoChallenge": "Photograph the white domes from the steps below.",
+    "mlKitLabels": [
+      "Church",
+      "Cathedral",
+      "Building",
+      "Stairs",
+      "Sky"
+    ],
+    "funFact": "Its travertine stone releases calcite when wet, which keeps the basilica white. It was completed in 1914."
+  },
+  {
+    "id": 74342,
+    "cityId": "paris",
+    "name": "Sainte-Chapelle",
+    "lat": 48.855278,
+    "lon": 2.345,
+    "description": "French royal chapel in Paris, France",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Sainte_Chapelle_-_Upper_level_1.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=74342",
+    "interests": [
+      "religion",
+      "architecture"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 60,
+    "riddle": "My walls are almost entirely glass: 1,113 stained-glass scenes made to house a crown of thorns.",
+    "photoChallenge": "Photograph the stained-glass windows of the upper chapel.",
+    "mlKitLabels": [
+      "Church",
+      "Pattern",
+      "Cathedral",
+      "Building"
+    ],
+    "funFact": "Louis IX built it in the 1240s to hold relics including the Crown of Thorns."
+  },
+  {
+    "id": 2801971,
+    "cityId": "paris",
+    "name": "Shakespeare and Company",
+    "lat": 48.8525,
+    "lon": 2.346944,
+    "description": "English-language bookstore in Paris",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Shakespeare_and_Company_bookstore%2C_Paris_13_August_2013.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2801971",
+    "interests": [
+      "quirky"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 50,
+    "riddle": "An English bookshop on the Left Bank where travelers called Tumbleweeds have slept among the shelves.",
+    "photoChallenge": "Photograph the green shopfront and yellow sign.",
+    "mlKitLabels": [
+      "Building",
+      "Shelf",
+      "Paper",
+      "Poster"
+    ],
+    "funFact": "George Whitman opened the shop in 1951 and later renamed it after Sylvia Beach's original, which published Ulysses in 1922."
+  },
+  {
+    "id": 44553917,
+    "cityId": "paris",
+    "name": "Wall of Love",
+    "lat": 48.884625,
+    "lon": 2.338431,
+    "description": "Historic site in Paris, France",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Le_mur_des_je_t'aime%2C_Place_des_Abbesses%2C_Montmartre%2C_Paris_(the_plaque_with_the_je_t'aime_in_311_languages).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=44553917",
+    "interests": [
+      "quirky"
+    ],
+    "visitMinutes": 15,
+    "unlockRadiusMeters": 50,
+    "riddle": "In a small Montmartre garden, blue tiles say 'I love you' 311 times in 250 languages.",
+    "photoChallenge": "Find 'I love you' in your own language and photograph it.",
+    "mlKitLabels": [
+      "Wall",
+      "Tile",
+      "Pattern"
+    ],
+    "funFact": "Created in 2000 by Frédéric Baron and Claire Kito from 612 enamelled lava tiles."
+  },
+  {
+    "id": 7290308,
+    "cityId": "london",
+    "name": "Big Ben",
+    "lat": 51.50067,
+    "lon": -0.12457,
+    "description": "Clock tower in London, England",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=7290308",
+    "interests": [
+      "architecture",
+      "history"
+    ],
+    "visitMinutes": 20,
+    "unlockRadiusMeters": 100,
+    "riddle": "Everyone calls me by my bell's name, but my tower was renamed for a queen in 2012.",
+    "photoChallenge": "Photograph the clock face.",
+    "mlKitLabels": [
+      "Clock",
+      "Tower",
+      "Building"
+    ],
+    "funFact": "Big Ben is the great bell. The tower has been called Elizabeth Tower since 2012."
+  },
+  {
+    "id": 354326,
+    "cityId": "london",
+    "name": "Borough Market",
+    "lat": 51.505556,
+    "lon": -0.090833,
+    "description": "Food market in Southwark, Central London, England",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/London_2018_March_IMG_0663.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=354326",
+    "interests": [
+      "food"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "Food has been sold here, by the southern end of London Bridge, for about a thousand years.",
+    "photoChallenge": "Photograph a stall's display of food.",
+    "mlKitLabels": [
+      "Food",
+      "Fruit",
+      "Vegetable",
+      "Bread",
+      "Cuisine"
+    ],
+    "funFact": "Borough Market is one of the oldest and largest food markets in London."
+  },
+  {
+    "id": 4675,
+    "cityId": "london",
+    "name": "British Museum",
+    "lat": 51.5194,
+    "lon": -0.1269,
+    "description": "National museum in London, England",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/British_Museum_from_NE_2.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=4675",
+    "interests": [
+      "history",
+      "art"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "Behind my Greek columns, a stone carved in three scripts cracked the code of ancient Egypt. Entry is free.",
+    "photoChallenge": "Photograph the columned front or the glass roof of the Great Court.",
+    "mlKitLabels": [
+      "Museum",
+      "Building",
+      "Palace",
+      "Pattern"
+    ],
+    "funFact": "Founded in 1753, it is home to the Rosetta Stone."
+  },
+  {
+    "id": 3969,
+    "cityId": "london",
+    "name": "Buckingham Palace",
+    "lat": 51.500833,
+    "lon": -0.141944,
+    "description": "Administrative headquarters of the British monarch",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Buckingham_Palace_London_Morning_2020_01_(cropped).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=3969",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 150,
+    "riddle": "When the royal standard flies above me, the monarch is home. Red-coated guards change at my gates.",
+    "photoChallenge": "Photograph the palace gates or the Victoria Memorial in front.",
+    "mlKitLabels": [
+      "Palace",
+      "Building",
+      "Statue",
+      "Monument"
+    ],
+    "funFact": "If the monarch is away, the Union Flag flies instead of the Royal Standard."
+  },
+  {
+    "id": 209815,
+    "cityId": "london",
+    "name": "HMS Belfast",
+    "lat": 51.506667,
+    "lon": -0.081389,
+    "description": "Town-class light cruiser of the Royal Navy",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/London_November_2013-14a.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=209815",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "A grey warship moored for good on the Thames, I fired some of the first shots on D-Day.",
+    "photoChallenge": "Photograph the ship's guns, or the whole ship from the riverbank.",
+    "mlKitLabels": [
+      "Boat",
+      "Frigate",
+      "Vehicle",
+      "River"
+    ],
+    "funFact": "The cruiser supported the Normandy landings in 1944 and has been a museum ship since 1971."
+  },
+  {
+    "id": 981474,
+    "cityId": "london",
+    "name": "Leadenhall Market",
+    "lat": 51.5127,
+    "lon": -0.0835,
+    "description": "Covered market in the City of London",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Leadenhall_Market_In_London_-_Feb_2006_rotated.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=981474",
+    "interests": [
+      "food",
+      "architecture",
+      "quirky"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 60,
+    "riddle": "Under my painted Victorian roof, a young wizard went shopping on film.",
+    "photoChallenge": "Photograph the ornate painted roof.",
+    "mlKitLabels": [
+      "Building",
+      "Roof",
+      "Pattern",
+      "Metal"
+    ],
+    "funFact": "It stands on the site of the Roman forum of Londinium and was used for Diagon Alley in the first Harry Potter film."
+  },
+  {
+    "id": 30372,
+    "cityId": "london",
+    "name": "London Eye",
+    "lat": 51.5033,
+    "lon": -0.1194,
+    "description": "Observation wheel in London, England",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/London-Eye-2009.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=30372",
+    "interests": [
+      "nature",
+      "quirky"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 100,
+    "riddle": "Thirty-two glass capsules, one for each borough, carry riders slowly above the Thames.",
+    "photoChallenge": "Photograph the wheel with the river in the frame.",
+    "mlKitLabels": [
+      "Ferris wheel",
+      "River",
+      "Sky"
+    ],
+    "funFact": "Opened in 2000. The capsules are numbered 1 to 33, skipping 13 for luck."
+  },
+  {
+    "id": 310411,
+    "cityId": "london",
+    "name": "Natural History Museum",
+    "lat": 51.496111,
+    "lon": -0.176111,
+    "description": "Museum in South Kensington, London",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Natural_History_Museum_-_London.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=310411",
+    "interests": [
+      "history",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "Terracotta animals cover my walls, and a blue whale skeleton dives from my great hall ceiling.",
+    "photoChallenge": "Photograph the cathedral-like facade or the whale in Hintze Hall.",
+    "mlKitLabels": [
+      "Museum",
+      "Building",
+      "Dinosaur",
+      "Palace"
+    ],
+    "funFact": "Alfred Waterhouse's building opened in 1881. The blue whale replaced the Diplodocus cast in 2017."
+  },
+  {
+    "id": 229188,
+    "cityId": "london",
+    "name": "Piccadilly Circus",
+    "lat": 51.51,
+    "lon": -0.134444,
+    "description": "Road junction and public place in London, England",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Open_Happiness_Piccadilly_Circus_Blue-Pink_Hour_120917-1126-jikatu.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=229188",
+    "interests": [
+      "quirky",
+      "history"
+    ],
+    "visitMinutes": 20,
+    "unlockRadiusMeters": 100,
+    "riddle": "Not a big top at all, just a busy junction of giant glowing screens and a winged archer.",
+    "photoChallenge": "Photograph the winged archer statue with the screens behind.",
+    "mlKitLabels": [
+      "Statue",
+      "Neon",
+      "Crowd",
+      "Road"
+    ],
+    "funFact": "The archer is usually called Eros, but it actually depicts his brother Anteros."
+  },
+  {
+    "id": 179238,
+    "cityId": "london",
+    "name": "Royal Albert Hall",
+    "lat": 51.5011,
+    "lon": -0.1774,
+    "description": "Concert hall in South Kensington, London, England",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Royal_Albert_Hall%2C_London_-_Nov_2012.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=179238",
+    "interests": [
+      "music",
+      "architecture"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 100,
+    "riddle": "A queen built me to honor her husband. I'm an oval hall where the Proms play every summer.",
+    "photoChallenge": "Photograph the round red-brick hall and its frieze.",
+    "mlKitLabels": [
+      "Building",
+      "Brick",
+      "Concert",
+      "Palace"
+    ],
+    "funFact": "Queen Victoria opened the hall in 1871 in memory of Prince Albert."
+  },
+  {
+    "id": 2116548,
+    "cityId": "london",
+    "name": "Shakespeare's Globe",
+    "lat": 51.5081,
+    "lon": -0.097222,
+    "description": "Theatre in London, England",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Shakespeare's_Globe-London-2.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2116548",
+    "interests": [
+      "music",
+      "history"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 60,
+    "riddle": "A round wooden playhouse with the only thatched roof allowed in London since the Great Fire.",
+    "photoChallenge": "Photograph the white walls and thatched roof.",
+    "mlKitLabels": [
+      "Building",
+      "Roof"
+    ],
+    "funFact": "This reconstruction of Shakespeare's theatre opened in 1997, close to the original site."
+  },
+  {
+    "id": 102198,
+    "cityId": "london",
+    "name": "St Paul's Cathedral",
+    "lat": 51.5138,
+    "lon": -0.0983,
+    "description": "Anglican cathedral in London, England",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/St_Pauls_aerial_(cropped).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=102198",
+    "interests": [
+      "religion",
+      "architecture"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "Rebuilt by Christopher Wren after a great fire. Whisper against my gallery wall and a friend across the dome can hear you.",
+    "photoChallenge": "Photograph the great dome, ideally from the Millennium Bridge.",
+    "mlKitLabels": [
+      "Cathedral",
+      "Church",
+      "Building",
+      "Skyline"
+    ],
+    "funFact": "The current cathedral replaced the one destroyed in the Great Fire of 1666."
+  },
+  {
+    "id": 60646,
+    "cityId": "london",
+    "name": "Tower Bridge",
+    "lat": 51.5056,
+    "lon": -0.0753,
+    "description": "Bridge over the Thames in London, England",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Tower_Bridge_at_Dawn.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=60646",
+    "interests": [
+      "architecture",
+      "history"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 150,
+    "riddle": "People often call me by my neighbor's name. My road lifts like a drawbridge to let tall ships pass.",
+    "photoChallenge": "Photograph both towers and the walkways between them.",
+    "mlKitLabels": [
+      "Bridge",
+      "Tower",
+      "River",
+      "Infrastructure"
+    ],
+    "funFact": "Opened in 1894. Its high-level walkways now have glass floors."
+  },
+  {
+    "id": 31165,
+    "cityId": "london",
+    "name": "Tower of London",
+    "lat": 51.508056,
+    "lon": -0.076111,
+    "description": "Castle in London, England",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Tower_of_London_from_the_Shard_(8515883950).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=31165",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 150,
+    "riddle": "Legend says the kingdom will fall if my ravens ever leave. Crown jewels glitter inside my walls.",
+    "photoChallenge": "Photograph the White Tower or a Yeoman Warder.",
+    "mlKitLabels": [
+      "Castle",
+      "Building",
+      "Tower",
+      "Wall",
+      "Brick"
+    ],
+    "funFact": "William the Conqueror began the White Tower in the 1070s. At least six ravens are kept there at all times."
+  },
+  {
+    "id": 62107,
+    "cityId": "london",
+    "name": "Trafalgar Square",
+    "lat": 51.508056,
+    "lon": -0.128056,
+    "description": "Public square in London, England",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Trafalgar_Square%2C_London_2_-_Jun_2009.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=62107",
+    "interests": [
+      "history",
+      "art"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 100,
+    "riddle": "An admiral watches from a column guarded by four bronze lions, and one plinth shows ever-changing modern art.",
+    "photoChallenge": "Photograph one of the four lions at the foot of the column.",
+    "mlKitLabels": [
+      "Statue",
+      "Monument",
+      "Sky"
+    ],
+    "funFact": "The Fourth Plinth has hosted a rotating series of contemporary artworks since 1999."
+  },
+  {
+    "id": 43245,
+    "cityId": "london",
+    "name": "Westminster Abbey",
+    "lat": 51.499444,
+    "lon": -0.1275,
+    "description": "Church in London, England",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Westminster_Abbey%2C_Westminster.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=43245",
+    "interests": [
+      "religion",
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "Nearly every coronation since 1066 has happened under my roof, and Newton and Darwin lie within.",
+    "photoChallenge": "Photograph the twin west towers.",
+    "mlKitLabels": [
+      "Church",
+      "Cathedral",
+      "Tower",
+      "Building"
+    ],
+    "funFact": "Its Poets' Corner holds the graves and memorials of dozens of writers."
+  },
+  {
+    "id": 3753325,
+    "cityId": "nyc",
+    "name": "Bethesda Terrace and Fountain",
+    "lat": 40.7741,
+    "lon": -73.9711,
+    "description": "Architectural features in New York City's Central Park",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Bethesda_Terrace_and_Fountain%2C_Central_Park%2C_2025.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=3753325",
+    "interests": [
+      "nature",
+      "art"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 100,
+    "riddle": "An angel of the waters stands on my fountain at the heart of the park, celebrating clean water reaching the city.",
+    "photoChallenge": "Photograph the angel on top of the fountain.",
+    "mlKitLabels": [
+      "Statue",
+      "Park",
+      "Monument"
+    ],
+    "funFact": "Emma Stebbins sculpted the Angel of the Waters, unveiled in 1873."
+  },
+  {
+    "id": 47742,
+    "cityId": "nyc",
+    "name": "Brooklyn Bridge",
+    "lat": 40.7057,
+    "lon": -73.9964,
+    "description": "Bridge in New York City",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=47742",
+    "interests": [
+      "architecture",
+      "history"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 400,
+    "riddle": "When I opened in 1883 I was the longest suspension bridge in the world. A showman marched elephants across me to prove I was safe.",
+    "photoChallenge": "Photograph the Gothic stone arches and the web of cables.",
+    "mlKitLabels": [
+      "Bridge",
+      "Infrastructure",
+      "Sky",
+      "River"
+    ],
+    "funFact": "In 1884, P. T. Barnum led 21 elephants across the bridge."
+  },
+  {
+    "id": 169321,
+    "cityId": "nyc",
+    "name": "Carnegie Hall",
+    "lat": 40.765,
+    "lon": -73.98,
+    "description": "Concert venue in Manhattan, New York",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Carnegie_Hall_-_Full_(48155558466).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=169321",
+    "interests": [
+      "music"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 75,
+    "riddle": "How do you get to me? Practice, practice, practice.",
+    "photoChallenge": "Photograph the brick facade and its arched windows.",
+    "mlKitLabels": [
+      "Building",
+      "Brick",
+      "Concert"
+    ],
+    "funFact": "Opened in 1891. Tchaikovsky conducted on opening night."
+  },
+  {
+    "id": 446394,
+    "cityId": "nyc",
+    "name": "Charging Bull",
+    "lat": 40.705576,
+    "lon": -74.013421,
+    "description": "Bronze sculpture in Manhattan, New York",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Charging_Bull_statue.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=446394",
+    "interests": [
+      "art",
+      "quirky"
+    ],
+    "visitMinutes": 15,
+    "unlockRadiusMeters": 60,
+    "riddle": "A bronze beast appeared overnight in 1989 as an unpermitted gift to the city, and was never sent away.",
+    "photoChallenge": "Photograph the bull head-on.",
+    "mlKitLabels": [
+      "Statue",
+      "Bull",
+      "Metal",
+      "Cattle"
+    ],
+    "funFact": "Arturo Di Modica installed the sculpture without permission in December 1989."
+  },
+  {
+    "id": 4308395,
+    "cityId": "nyc",
+    "name": "Chelsea Market",
+    "lat": 40.7425,
+    "lon": -74.0061,
+    "description": "Multi-use building in New York City",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Chelsea_Market_(49052085186).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=4308395",
+    "interests": [
+      "food",
+      "quirky"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 75,
+    "riddle": "A famous sandwich cookie was invented in my old factory buildings. Now I'm a food hall.",
+    "photoChallenge": "Photograph a food stall or the industrial brick corridor.",
+    "mlKitLabels": [
+      "Food",
+      "Building",
+      "Brick",
+      "Cuisine"
+    ],
+    "funFact": "The complex was a Nabisco factory, where the Oreo was created in 1912."
+  },
+  {
+    "id": 9736,
+    "cityId": "nyc",
+    "name": "Empire State Building",
+    "lat": 40.7483,
+    "lon": -73.9856,
+    "description": "Office skyscraper in Manhattan, New York",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Empire_State_Building_(aerial_view).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=9736",
+    "interests": [
+      "architecture",
+      "nature"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 100,
+    "riddle": "I was built in just over a year during the Great Depression, and my spire was meant to dock airships.",
+    "photoChallenge": "Photograph the Art Deco spire from street level.",
+    "mlKitLabels": [
+      "Skyscraper",
+      "Building",
+      "Tower",
+      "Sky"
+    ],
+    "funFact": "Completed in 1931 in about 13 months, it was the world's tallest building for nearly 40 years."
+  },
+  {
+    "id": 253850,
+    "cityId": "nyc",
+    "name": "Flatiron Building",
+    "lat": 40.741111,
+    "lon": -73.989722,
+    "description": "Skyscraper in Manhattan, New York",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Edificio_Fuller_(Flatiron)_en_2010_desde_el_Empire_State_crop_boxin.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=253850",
+    "interests": [
+      "architecture"
+    ],
+    "visitMinutes": 20,
+    "unlockRadiusMeters": 75,
+    "riddle": "I'm a triangle of a skyscraper, named for my resemblance to a household appliance.",
+    "photoChallenge": "Photograph the narrow 'prow' where two avenues meet.",
+    "mlKitLabels": [
+      "Building",
+      "Skyscraper",
+      "Tower"
+    ],
+    "funFact": "Completed in 1902, its 22 floors rise from a triangular lot where Broadway crosses Fifth Avenue."
+  },
+  {
+    "id": 301591,
+    "cityId": "nyc",
+    "name": "Grand Central Terminal",
+    "lat": 40.7528,
+    "lon": -73.9772,
+    "description": "Railway terminal in Manhattan, New York",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Image-Grand_central_Station_Outside_Night_2.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=301591",
+    "interests": [
+      "architecture",
+      "history",
+      "quirky"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 100,
+    "riddle": "My ceiling shows the night sky painted backwards, and a four-faced golden clock sits on my information booth.",
+    "photoChallenge": "Photograph the four-faced clock in the main concourse.",
+    "mlKitLabels": [
+      "Clock",
+      "Building",
+      "Crowd"
+    ],
+    "funFact": "Opened in 1913. Near the Oyster Bar, a 'whispering gallery' carries voices across the vaulted ceiling."
+  },
+  {
+    "id": 2509793,
+    "cityId": "nyc",
+    "name": "High Line",
+    "lat": 40.7483,
+    "lon": -74.005,
+    "description": "Linear park in New York City",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/High_Line_Park%2C_Section_1a.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=2509793",
+    "interests": [
+      "nature",
+      "architecture",
+      "quirky"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 400,
+    "riddle": "Freight trains once rumbled along me. Now I'm a garden in the sky above the streets of the West Side.",
+    "photoChallenge": "Photograph the elevated walkway with plants and buildings around it.",
+    "mlKitLabels": [
+      "Park",
+      "Plant",
+      "Garden",
+      "Flora",
+      "Building"
+    ],
+    "funFact": "The elevated rail line opened in 1934 and reopened as a park in 2009."
+  },
+  {
+    "id": 964518,
+    "cityId": "nyc",
+    "name": "Katz's Delicatessen",
+    "lat": 40.7223,
+    "lon": -73.9874,
+    "description": "Jewish deli in Manhattan, New York City",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Katz's_Delicatessen_(51623899326).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=964518",
+    "interests": [
+      "food"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 50,
+    "riddle": "I've piled pastrami high since 1888, and a famous movie scene had customers asking for 'what she's having'.",
+    "photoChallenge": "Photograph your sandwich or the neon sign.",
+    "mlKitLabels": [
+      "Food",
+      "Cuisine",
+      "Meal",
+      "Bread",
+      "Neon",
+      "Fast food"
+    ],
+    "funFact": "The famous scene is from When Harry Met Sally (1989)."
+  },
+  {
+    "id": 37535,
+    "cityId": "nyc",
+    "name": "Metropolitan Museum of Art",
+    "lat": 40.7794,
+    "lon": -73.9631,
+    "description": "Art museum in New York City",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Metropolitan_Museum_of_Art_(The_Met)_-_Central_Park%2C_NYC.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=37535",
+    "interests": [
+      "art"
+    ],
+    "visitMinutes": 60,
+    "unlockRadiusMeters": 150,
+    "riddle": "On Fifth Avenue's Museum Mile, I keep an entire Egyptian temple under glass.",
+    "photoChallenge": "Photograph the grand columned entrance on Fifth Avenue.",
+    "mlKitLabels": [
+      "Museum",
+      "Building",
+      "Palace",
+      "Stairs"
+    ],
+    "funFact": "The Temple of Dendur was a gift from Egypt and is displayed in its own glass-walled wing."
+  },
+  {
+    "id": 14814702,
+    "cityId": "nyc",
+    "name": "New York Public Library",
+    "lat": 40.753333,
+    "lon": -73.982222,
+    "description": "Library building in Manhattan, New York",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/New_York_Public_Library_-_Main_Branch_(51396225599).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=14814702",
+    "interests": [
+      "architecture",
+      "art"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 75,
+    "riddle": "Two marble lions named Patience and Fortitude guard my steps on Fifth Avenue.",
+    "photoChallenge": "Photograph one of the stone lions.",
+    "mlKitLabels": [
+      "Statue",
+      "Building",
+      "Stairs",
+      "Monument"
+    ],
+    "funFact": "The building opened in 1911. Its Rose Main Reading Room is about 90 m (297 ft) long."
+  },
+  {
+    "id": 245236,
+    "cityId": "nyc",
+    "name": "St. Patrick's Cathedral",
+    "lat": 40.758611,
+    "lon": -73.976389,
+    "description": "Catholic cathedral in Manhattan, New York",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/St._Patrick's_Cathedral_-_2026_(55284018525).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=245236",
+    "interests": [
+      "religion",
+      "architecture"
+    ],
+    "visitMinutes": 40,
+    "unlockRadiusMeters": 75,
+    "riddle": "Across from a famous bronze Atlas, my white Gothic spires hold their own among the skyscrapers of Fifth Avenue.",
+    "photoChallenge": "Photograph the twin spires from Fifth Avenue.",
+    "mlKitLabels": [
+      "Cathedral",
+      "Church",
+      "Tower",
+      "Building"
+    ],
+    "funFact": "Opened in 1879, it is the largest Gothic-style Catholic cathedral in North America."
+  },
+  {
+    "id": 28617,
+    "cityId": "nyc",
+    "name": "Statue of Liberty",
+    "lat": 40.689167,
+    "lon": -74.044444,
+    "description": "Colossal sculpture in New York Harbor",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Front_view_of_Statue_of_Liberty_(cropped).jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=28617",
+    "interests": [
+      "history"
+    ],
+    "visitMinutes": 90,
+    "unlockRadiusMeters": 200,
+    "riddle": "A gift from France, my copper skin hangs on an iron frame designed by the engineer of a famous Paris tower.",
+    "photoChallenge": "Photograph the statue with her torch raised, from the island or the ferry.",
+    "mlKitLabels": [
+      "Statue",
+      "Monument",
+      "Sky"
+    ],
+    "funFact": "Dedicated in 1886. Gustave Eiffel designed her internal frame, and her copper skin had turned green by the early 1900s."
+  },
+  {
+    "id": 148913,
+    "cityId": "nyc",
+    "name": "Strawberry Fields",
+    "lat": 40.775556,
+    "lon": -73.975,
+    "description": "Memorial to John Lennon in New York City",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/2960-Central_Park-Strawberry_Fields.JPG?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=148913",
+    "interests": [
+      "music",
+      "nature"
+    ],
+    "visitMinutes": 20,
+    "unlockRadiusMeters": 75,
+    "riddle": "A black-and-white mosaic in the park spells a single word from a famous song.",
+    "photoChallenge": "Photograph the 'Imagine' mosaic.",
+    "mlKitLabels": [
+      "Pattern",
+      "Tile",
+      "Park"
+    ],
+    "funFact": "The memorial to John Lennon sits across the street from the Dakota, where he lived."
+  },
+  {
+    "id": 31389,
+    "cityId": "nyc",
+    "name": "Times Square",
+    "lat": 40.7575,
+    "lon": -73.9858,
+    "description": "Intersection and area in Manhattan, New York",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/New_york_times_square-terabass.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=31389",
+    "interests": [
+      "quirky",
+      "music"
+    ],
+    "visitMinutes": 30,
+    "unlockRadiusMeters": 150,
+    "riddle": "Named after a newspaper, I'm a crossroads of glowing billboards where a ball drops every New Year's Eve.",
+    "photoChallenge": "Photograph the wall of illuminated billboards.",
+    "mlKitLabels": [
+      "Neon",
+      "Crowd",
+      "Road"
+    ],
+    "funFact": "It was renamed in 1904 when The New York Times moved its headquarters here."
+  },
+  {
+    "id": 745249,
+    "cityId": "nyc",
+    "name": "Washington Square Park",
+    "lat": 40.730833,
+    "lon": -73.997778,
+    "description": "Public park in Manhattan, New York",
+    "imageUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Washington_Square_Arch-Isabella.jpg?width=640",
+    "wikiUrl": "https://en.wikipedia.org/?curid=745249",
+    "interests": [
+      "nature",
+      "quirky"
+    ],
+    "visitMinutes": 45,
+    "unlockRadiusMeters": 120,
+    "riddle": "A marble arch honors the first president, a fountain sits at my center, and chess players and street musicians fill my paths.",
+    "photoChallenge": "Photograph the marble arch.",
+    "mlKitLabels": [
+      "Monument",
+      "Park",
+      "Building",
+      "Crowd"
+    ],
+    "funFact": "The arch marks the 100th anniversary of George Washington's inauguration and was completed in 1892."
+  }
+]
