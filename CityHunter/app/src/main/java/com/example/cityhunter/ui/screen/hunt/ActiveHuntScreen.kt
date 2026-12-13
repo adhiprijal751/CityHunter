@@ -17,6 +17,14 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Flag
 import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material.icons.rounded.BugReport
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Explore
+import androidx.compose.material.icons.rounded.LocationSearching
+import androidx.compose.material.icons.automirrored.rounded.ManageSearch
+import androidx.compose.material.icons.rounded.Place
+import androidx.compose.material.icons.rounded.QuestionMark
+import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -48,6 +56,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.cityhunter.BuildConfig
 import com.example.cityhunter.data.local.HuntMode
 import com.example.cityhunter.domain.formatDistance
+import com.example.cityhunter.ui.components.IconText
 import com.example.cityhunter.ui.components.LoadingBox
 import com.example.cityhunter.ui.components.PlaceImage
 import com.example.cityhunter.ui.components.PointsPill
@@ -90,9 +99,12 @@ fun ActiveHuntScreen(
                 title = {
                     Column {
                         Text(uiState.cityName)
-                        Text(
-                            if (uiState.mode == HuntMode.RIDDLE) "🕵️ Riddle mode" else "🧭 Explore mode",
-                            style = MaterialTheme.typography.labelMedium
+                        val isRiddle = uiState.mode == HuntMode.RIDDLE
+                        IconText(
+                            icon = if (isRiddle) Icons.AutoMirrored.Rounded.ManageSearch else Icons.Rounded.Explore,
+                            text = if (isRiddle) "Riddle mode" else "Explore mode",
+                            style = MaterialTheme.typography.labelMedium,
+                            iconSize = 14.dp
                         )
                     }
                 },
@@ -132,17 +144,24 @@ fun ActiveHuntScreen(
                                 style = MaterialTheme.typography.titleLarge,
                                 modifier = Modifier.weight(1f)
                             )
-                            PointsPill("⭐ ${uiState.points} pts")
+                            PointsPill("${uiState.points} pts", icon = Icons.Rounded.Star)
                         }
                         LinearProgressIndicator(
                             progress = { if (uiState.stops.isEmpty()) 0f else uiState.foundCount / uiState.stops.size.toFloat() },
                             modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp))
                         )
-                        Text(
-                            if (uiState.hasLocation) "Walk to any stop to unlock it. Each one is worth ${uiState.pointsPerStop} pts."
-                            else "📡 Waiting for your location… allow location access to unlock stops.",
-                            style = MaterialTheme.typography.bodyMedium
-                        )
+                        if (uiState.hasLocation) {
+                            Text(
+                                "Walk to any stop to unlock it. Each one is worth ${uiState.pointsPerStop} pts.",
+                                style = MaterialTheme.typography.bodyMedium
+                            )
+                        } else {
+                            IconText(
+                                icon = Icons.Rounded.LocationSearching,
+                                text = "Waiting for your location… allow location access to unlock stops.",
+                                style = MaterialTheme.typography.bodyMedium
+                            )
+                        }
                     }
                 }
             }
@@ -198,7 +217,12 @@ private fun StopCard(stop: StopUi, onClick: () -> Unit, onSimulateArrival: () ->
                         modifier = Modifier.fillMaxSize()
                     ) {
                         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                            Text("❓", style = MaterialTheme.typography.headlineMedium)
+                            Icon(
+                                Icons.Rounded.QuestionMark,
+                                contentDescription = "Mystery stop",
+                                tint = MaterialTheme.colorScheme.onTertiaryContainer,
+                                modifier = Modifier.size(36.dp)
+                            )
                         }
                     }
                 }
@@ -225,17 +249,22 @@ private fun StopCard(stop: StopUi, onClick: () -> Unit, onSimulateArrival: () ->
                     overflow = TextOverflow.Ellipsis
                 )
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(
-                        when {
-                            stop.isUnlocked -> "✅ Found · +${stop.points} pts"
-                            stop.distanceMeters != null -> "📍 ${formatDistance(stop.distanceMeters)} away"
-                            else -> "📍 Distance unknown"
+                    IconText(
+                        icon = if (stop.isUnlocked) Icons.Rounded.CheckCircle else Icons.Rounded.Place,
+                        text = when {
+                            stop.isUnlocked -> "Found · +${stop.points} pts"
+                            stop.distanceMeters != null -> "${formatDistance(stop.distanceMeters)} away"
+                            else -> "Distance unknown"
                         },
                         style = MaterialTheme.typography.labelLarge,
+                        iconTint = if (stop.isUnlocked) FoundGreen else MaterialTheme.colorScheme.primary,
+                        iconSize = 16.dp,
                         modifier = Modifier.weight(1f)
                     )
                     if (BuildConfig.DEBUG && !stop.isUnlocked) {
-                        TextButton(onClick = onSimulateArrival) { Text("🧪 Arrive") }
+                        TextButton(onClick = onSimulateArrival) {
+                            IconText(icon = Icons.Rounded.BugReport, text = "Arrive", iconSize = 16.dp)
+                        }
                     }
                 }
             }

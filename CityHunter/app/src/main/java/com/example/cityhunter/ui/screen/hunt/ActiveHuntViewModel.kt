@@ -15,6 +15,7 @@ import com.example.cityhunter.domain.StopVerifier
 import com.example.cityhunter.domain.VerificationEvidence
 import com.example.cityhunter.domain.distanceMeters
 import dagger.hilt.android.lifecycle.HiltViewModel
+import javax.inject.Inject
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.Flow
@@ -26,7 +27,6 @@ import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
-import javax.inject.Inject
 
 data class StopUi(
     val placeId: Long,
@@ -133,8 +133,8 @@ class ActiveHuntViewModel @Inject constructor(
     private suspend fun unlock(placeId: Long, method: String) = unlockMutex.withLock {
         val id = huntId ?: return@withLock
         val result = huntRepository.unlockStop(id, placeId, method) ?: return@withLock
-        _events.send("🎉 You found ${result.placeName}! +${result.points} pts")
-        if (result.huntCompleted) _events.send("🏆 Hunt complete! +${result.bonus} bonus")
+        _events.send("You found ${result.placeName}! +${result.points} pts")
+        if (result.huntCompleted) _events.send("Hunt complete! +${result.bonus} bonus")
     }
 
     fun endHunt() {

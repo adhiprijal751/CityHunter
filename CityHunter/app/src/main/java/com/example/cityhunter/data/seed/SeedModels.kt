@@ -35,7 +35,7 @@ data class SeedPlace(
 )
 
 @Serializable
-data class Interest(val id: String, val label: String, val emoji: String, val keywords: List<String> = emptyList())
+data class Interest(val id: String, val label: String, val icon: String? = null, val keywords: List<String> = emptyList())
 
 @Serializable
 data class InterestsFile(val interests: List<Interest>, val excludeKeywords: List<String> = emptyList())

@@ -3,7 +3,7 @@
     {
       "id": "history",
       "label": "History",
-      "emoji": "🏰",
+      "icon": "castle",
       "keywords": [
         "castle",
         "fort",
@@ -40,7 +40,7 @@
     {
       "id": "architecture",
       "label": "Architecture",
-      "emoji": "🏛️",
+      "icon": "account_balance",
       "keywords": [
         "building",
         "bridge",
@@ -74,7 +74,7 @@
     {
       "id": "art",
       "label": "Art & Museums",
-      "emoji": "🎨",
+      "icon": "palette",
       "keywords": [
         "art",
         "museum",
@@ -91,7 +91,7 @@
     {
       "id": "nature",
       "label": "Nature & Relaxing",
-      "emoji": "🌳",
+      "icon": "park",
       "keywords": [
         "park",
         "garden",
@@ -118,7 +118,7 @@
     {
       "id": "food",
       "label": "Food & Drink",
-      "emoji": "🥐",
+      "icon": "restaurant",
       "keywords": [
         "market",
         "market hall",
@@ -145,7 +145,7 @@
     {
       "id": "music",
       "label": "Music & Theatre",
-      "emoji": "🎭",
+      "icon": "theater_comedy",
       "keywords": [
         "opera",
         "opera house",
@@ -162,7 +162,7 @@
     {
       "id": "religion",
       "label": "Sacred Places",
-      "emoji": "⛪",
+      "icon": "church",
       "keywords": [
         "church",
         "cathedral",
@@ -181,7 +181,7 @@
     {
       "id": "quirky",
       "label": "Quirky & Hidden Gems",
-      "emoji": "🦄",
+      "icon": "auto_awesome",
       "keywords": [
         "sculpture",
         "statue",

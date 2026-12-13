@@ -7,10 +7,19 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.rounded.BugReport
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Extension
+import androidx.compose.material.icons.rounded.Lightbulb
+import androidx.compose.material.icons.rounded.Lock
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
+import androidx.compose.material.icons.rounded.PhotoCamera
+import androidx.compose.material.icons.rounded.Place
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
@@ -29,11 +38,13 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.cityhunter.BuildConfig
+import com.example.cityhunter.ui.components.IconText
 import com.example.cityhunter.ui.components.LoadingBox
 import com.example.cityhunter.ui.components.PlaceImage
 
@@ -97,29 +108,38 @@ fun StopDetailScreen(
                     modifier = Modifier.fillMaxWidth().height(160.dp)
                 ) {
                     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                        Text("❓🔒", style = MaterialTheme.typography.displaySmall)
+                        Icon(
+                            Icons.Rounded.Lock,
+                            contentDescription = "Locked stop",
+                            tint = MaterialTheme.colorScheme.onTertiaryContainer,
+                            modifier = Modifier.size(56.dp)
+                        )
                     }
                 }
             }
 
             // --- Riddle ---
-            InfoCard(title = "🧩 Riddle", body = place.riddle)
+            InfoCard(icon = Icons.Rounded.Extension, title = "Riddle", body = place.riddle)
 
             if (stop.isUnlocked) {
                 InfoCard(
-                    title = "✅ Found! +${stop.stop.points} pts",
+                    icon = Icons.Rounded.CheckCircle,
+                    title = "Found! +${stop.stop.points} pts",
                     body = "Nice work, hunter.",
                     containerColor = MaterialTheme.colorScheme.secondaryContainer
                 )
-                InfoCard(title = "💡 Fun fact", body = place.funFact)
-                InfoCard(title = "📸 Photo idea", body = place.photoChallenge)
+                InfoCard(icon = Icons.Rounded.Lightbulb, title = "Fun fact", body = place.funFact)
+                InfoCard(icon = Icons.Rounded.PhotoCamera, title = "Photo idea", body = place.photoChallenge)
             } else {
                 InfoCard(
-                    title = "📍 How to unlock",
+                    icon = Icons.Rounded.Place,
+                    title = "How to unlock",
                     body = "Get within ${place.unlockRadiusMeters} m of this stop and it unlocks automatically."
                 )
                 if (BuildConfig.DEBUG) {
-                    TextButton(onClick = stopViewModel::simulateArrival) { Text("🧪 Debug: simulate arrival") }
+                    TextButton(onClick = stopViewModel::simulateArrival) {
+                        IconText(icon = Icons.Rounded.BugReport, text = "Debug: simulate arrival", iconSize = 16.dp)
+                    }
                 }
             }
 
@@ -127,7 +147,7 @@ fun StopDetailScreen(
             when (val summary = uiState.summary) {
                 SummaryUiState.Hidden -> Unit
                 SummaryUiState.Loading -> CircularProgressIndicator(Modifier.align(Alignment.CenterHorizontally))
-                is SummaryUiState.Success -> InfoCard(title = "📖 Learn more", body = summary.text)
+                is SummaryUiState.Success -> InfoCard(icon = Icons.AutoMirrored.Rounded.MenuBook, title = "Learn more", body = summary.text)
                 is SummaryUiState.Error -> Column {
                     Text(summary.message, color = MaterialTheme.colorScheme.error)
                     TextButton(onClick = stopViewModel::loadSummary) { Text("Try again") }
@@ -144,6 +164,7 @@ fun StopDetailScreen(
 
 @Composable
 private fun InfoCard(
+    icon: ImageVector,
     title: String,
     body: String,
     containerColor: Color = MaterialTheme.colorScheme.surfaceVariant
@@ -153,7 +174,12 @@ private fun InfoCard(
         modifier = Modifier.fillMaxWidth()
     ) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Text(title, style = MaterialTheme.typography.titleMedium)
+            IconText(
+                icon = icon,
+                text = title,
+                style = MaterialTheme.typography.titleMedium,
+                iconTint = MaterialTheme.colorScheme.primary
+            )
             Text(body, style = MaterialTheme.typography.bodyLarge)
         }
     }

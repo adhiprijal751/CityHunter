@@ -15,6 +15,10 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Logout
 import androidx.compose.material.icons.filled.EmojiEvents
+import androidx.compose.material.icons.rounded.Explore
+import androidx.compose.material.icons.automirrored.rounded.ManageSearch
+import androidx.compose.material.icons.rounded.Map
+import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -34,6 +38,7 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.cityhunter.data.local.HuntMode
+import com.example.cityhunter.ui.components.IconText
 import com.example.cityhunter.ui.components.LoadingBox
 import com.example.cityhunter.ui.components.PlaceImage
 import com.example.cityhunter.ui.components.PointsPill
@@ -52,7 +57,14 @@ fun HomeScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("City Hunter 🗺️") },
+                title = {
+                    IconText(
+                        icon = Icons.Rounded.Map,
+                        text = "City Hunter",
+                        iconTint = MaterialTheme.colorScheme.primary,
+                        iconSize = 28.dp
+                    )
+                },
                 actions = {
                     IconButton(onClick = onLeaderboardClick) {
                         Icon(Icons.Filled.EmojiEvents, contentDescription = "Leaderboard")
@@ -87,10 +99,10 @@ fun HomeScreen(
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         Column(Modifier.weight(1f)) {
-                            Text("Hi, ${uiState.displayName}! 👋", style = MaterialTheme.typography.titleLarge)
+                            Text("Hi, ${uiState.displayName}!", style = MaterialTheme.typography.titleLarge)
                             Text("${uiState.huntsCompleted} hunts completed")
                         }
-                        PointsPill("⭐ ${uiState.totalPoints} pts")
+                        PointsPill("${uiState.totalPoints} pts", icon = Icons.Rounded.Star)
                     }
                 }
             }
@@ -110,10 +122,13 @@ fun HomeScreen(
                                 style = MaterialTheme.typography.titleMedium,
                                 color = MaterialTheme.colorScheme.onSecondary
                             )
-                            Text(
-                                (if (activeHunt.mode == HuntMode.RIDDLE) "🕵️ Riddle mode" else "🧭 Explore mode") +
+                            val isRiddle = activeHunt.mode == HuntMode.RIDDLE
+                            IconText(
+                                icon = if (isRiddle) Icons.AutoMirrored.Rounded.ManageSearch else Icons.Rounded.Explore,
+                                text = (if (isRiddle) "Riddle mode" else "Explore mode") +
                                     " · ${activeHunt.points} pts so far · Tap to continue",
-                                color = MaterialTheme.colorScheme.onSecondary
+                                iconTint = MaterialTheme.colorScheme.onSecondary,
+                                style = MaterialTheme.typography.bodyMedium.copy(color = MaterialTheme.colorScheme.onSecondary)
                             )
                         }
                     }

@@ -13,3 +13,8 @@ val Cream = Color(0xFFFFF8F0)
 val Ink = Color(0xFF2B2118)
 val Night = Color(0xFF1C1712)
 val FoundGreen = Color(0xFF2E9E4F)
+
+// Leaderboard medals
+val MedalGold = Color(0xFFE6A800)
+val MedalSilver = Color(0xFF9EA7B0)
+val MedalBronze = Color(0xFFB4693C)
